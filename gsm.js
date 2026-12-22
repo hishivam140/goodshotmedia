@@ -118,6 +118,30 @@
     var zones = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) { e.isIntersecting ? visible.add(e.target) : visible.delete(e.target); });
       wa.classList.toggle("show", visible.size === 0);
+
+      /* Cost per customer calculator */
+(function () {
+  "use strict";
+  if (!document.getElementById("calc")) return;
+  var get = function (id) { return document.getElementById(id); };
+  var spend = get("c-spend"), leads = get("c-leads"), cust = get("c-cust");
+  var num = function (n) { return Math.round(n).toLocaleString("en-IN"); };
+  function update() {
+    cust.max = Math.min(200, +leads.value);
+    var s = +spend.value, l = +leads.value, c = +cust.value;
+    var rate = Math.round(c / l * 1000) / 10;
+    get("o-spend").textContent = "₹" + num(s);
+    get("o-leads").textContent = num(l);
+    get("o-cust").textContent = num(c);
+    get("r-cust").textContent = "₹" + num(s / c);
+    get("r-lead").textContent = "₹" + num(s / l);
+    get("r-rate").textContent = rate + "%";
+    get("r-link").href = "https://wa.me/919702390894?text=" + encodeURIComponent(
+      "Hi Good Shot Media! We spend ₹" + num(s) + " a month on ads and get " + num(l) + " leads and " + num(c) + " customers. I'd like to discuss these numbers.");
+  }
+  [spend, leads, cust].forEach(function (el) { el.addEventListener("input", update); });
+  update();
+})();
     });
     all("#hero, #cta, #foot").forEach(function (el) { zones.observe(el); });
   }
