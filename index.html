@@ -3,16 +3,23 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Good Shot Media — Marketing Consultancy &amp; Growth Partner, Mumbai</title>
-<meta name="description" content="Good Shot Media is a Mumbai-based marketing consultancy and growth partner for founders, B2B &amp; tech companies and growing businesses. Followers are nice. Customers are better.">
+<title>Marketing Consultancy in Mumbai for B2B &amp; Founders | Good Shot Media</title>
+<meta name="description" content="Good Shot Media is a marketing consultancy and growth partner in Mumbai. We help founders, B2B and tech companies across India turn marketing into customers.">
 <meta name="theme-color" content="#0F2138">
 <link rel="canonical" href="https://goodshotmedia.in/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Good Shot Media — Your Brand. Our Shot.">
 <meta property="og:description" content="A Mumbai-based marketing consultancy and growth partner. Followers are nice. Customers are better.">
 <meta property="og:url" content="https://goodshotmedia.in/">
-<meta property="og:image" content="https://goodshotmedia.in/logo.png">
-<link rel="icon" type="image/png" href="logo.png">
+<meta property="og:image" content="https://goodshotmedia.in/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:site_name" content="Good Shot Media">
+<meta property="og:locale" content="en_IN">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "ProfessionalService", "@id": "https://goodshotmedia.in/#org", "name": "Good Shot Media", "alternateName": "GSM", "url": "https://goodshotmedia.in/", "logo": "https://goodshotmedia.in/logo.png", "image": "https://goodshotmedia.in/share.jpg", "slogan": "Your Brand. Our Shot.", "description": "Mumbai-based marketing consultancy and growth partner for founders, B2B and tech companies and growing businesses.", "telephone": "+919702390894", "email": "goodshotmedia.in@gmail.com", "address": {"@type": "PostalAddress", "addressLocality": "Mumbai", "addressRegion": "Maharashtra", "addressCountry": "IN"}, "areaServed": {"@type": "Country", "name": "India"}, "founder": [{"@type": "Person", "name": "Siddharth Sharma", "jobTitle": "Co-founder"}, {"@type": "Person", "name": "Shivam Sharma", "jobTitle": "Co-founder"}], "makesOffer": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Go-To-Market & Growth Strategy", "url": "https://goodshotmedia.in/services.html#gtm"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "B2B & Tech Positioning", "url": "https://goodshotmedia.in/services.html#positioning"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Content, Social & Founder Branding", "url": "https://goodshotmedia.in/services.html#content"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Performance Marketing", "url": "https://goodshotmedia.in/services.html#performance"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Influencer Partnerships", "url": "https://goodshotmedia.in/services.html#influencer"}}]}, {"@type": "WebSite", "@id": "https://goodshotmedia.in/#site", "url": "https://goodshotmedia.in/", "name": "Good Shot Media", "publisher": {"@id": "https://goodshotmedia.in/#org"}}]}</script>
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
@@ -67,6 +74,7 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spa
 .say h1 em { color: var(--orange); }
 .sub { display: flex; align-items: center; justify-content: space-between; gap: 20px 48px; margin-top: clamp(12px, 2.6svh, 28px); }
 .sub p { font-size: clamp(1.1rem, 1.5vw, 1.4rem); line-height: 1.4; max-width: 46ch; text-wrap: balance; }
+.clock { display: block; margin-top: .5em; font-size: .78em; color: var(--navy-pale); min-height: 1.4em; }
 .nice, .better { inset: 0; padding-top: calc(var(--head) + clamp(8px, 2.4svh, 28px)); pointer-events: none; }
 .better { color: var(--navy); clip-path: circle(0 at 50% 50%); }
 .better h2 em { display: block; font-size: min(12.4vw, 32svh); line-height: .9; }
@@ -110,13 +118,25 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spa
 .climb canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
 
 /* 4. Call */
-.call { position: relative; background: var(--navy); color: var(--white); height: max(100svh, 540px); overflow: hidden; }
+.call { position: relative; background: var(--navy); color: var(--white); height: max(100svh, 640px); overflow: hidden; }
 .call canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
 .call-in { position: relative; padding: calc(var(--head) + 3svh) var(--pad) 0; pointer-events: none; }
 .call-in a { pointer-events: auto; }
 .call h2 { font-size: min(9vw, 21svh); letter-spacing: -.05em; }
 .call h2 em { color: var(--orange); font-size: 1.08em; }
 .call .sub { justify-content: flex-start; }
+.call { user-select: none; -webkit-user-select: none; }
+.call [hidden] { display: none; }
+.call-in button { pointer-events: auto; }
+.won h2 { font-size: min(6.6vw, 15svh); }
+.real { margin-top: .8em; font-size: clamp(1.1rem, 1.5vw, 1.4rem); }
+.again, .dare { padding: 10px 0; border: 0; background: linear-gradient(currentColor, currentColor) 0 100% / 100% 2px no-repeat; color: var(--white); font-weight: 600; text-decoration: none; cursor: pointer; }
+.again:hover, .dare:hover { color: var(--orange); }
+#sling { position: absolute; width: 104px; height: 104px; margin: -52px 0 0 -52px; padding: 0; border: 0; border-radius: 50%; background: none; cursor: grab; touch-action: none; }
+#sling:active { cursor: grabbing; }
+#sling:disabled { cursor: default; }
+.note { position: fixed; left: 50%; bottom: 26px; z-index: 60; transform: translate(-50%, 90px); padding: 14px 22px; border-radius: 4px; background: var(--white); color: var(--navy); font-weight: 600; white-space: nowrap; visibility: hidden; transition: transform .5s var(--ease), visibility 0s .5s; }
+.note.show { transform: translate(-50%, 0); visibility: visible; transition: transform .5s var(--ease), visibility 0s; }
 
 .foot { position: relative; background: var(--paper); color: var(--navy); padding: clamp(36px, 4vw, 60px) var(--pad); display: grid; grid-template-columns: 1fr auto auto; gap: 32px clamp(40px, 7vw, 120px); }
 .foot a { display: block; width: fit-content; padding: 5px 0; text-decoration: none; overflow-wrap: anywhere; }
@@ -149,7 +169,10 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spa
   .steps li { padding: 14px 8px; }
   .steps h3 { font-size: min(4.2vw, 1.5rem); letter-spacing: -.03em; }
   .steps p { display: none; }
-  .call h2 { font-size: min(14vw, 14svh); }
+  .call { height: max(108svh, 660px); }
+  .won .sub { flex-direction: row; flex-wrap: wrap; }
+  .won .sub .btn { width: 100%; text-align: center; }
+  .call h2 { font-size: min(14vw, 13svh); }
   .call h2 em { display: block; font-size: 1.3em; line-height: .9; }
   .foot { grid-template-columns: auto minmax(0, 1fr); }
   .foot-name { grid-column: 1 / -1; }
@@ -184,7 +207,7 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spa
       <div class="say hello">
         <h1><span class="word" style="--i:0"><span>Your</span></span> <span class="word" style="--i:1"><span>Brand.</span></span> <span class="word" style="--i:2"><span><em>Our</em></span></span> <span class="word" style="--i:3"><span><em>Shot.</em></span></span></h1>
         <div class="sub">
-          <p>We help founders and B2B &amp; tech companies turn marketing into customers.</p>
+          <p>We help founders and B2B &amp; tech companies turn marketing into customers. <span class="clock"></span></p>
           <a class="btn" data-wa data-cheer href="https://wa.me/919702390894">Book a Discovery Call</a>
         </div>
       </div>
@@ -222,15 +245,27 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spa
 
   <section class="call" id="call" data-tone="navy">
     <canvas id="team" aria-hidden="true"></canvas>
-    <div class="call-in">
+    <div class="call-in ask">
       <h2>Ready to take <em>the shot?</em></h2>
       <div class="sub">
         <a class="btn" data-wa data-cheer href="https://wa.me/919702390894">Book a Discovery Call</a>
-        <p>The first call is free, with no obligation.</p>
+        <p class="tally" role="status">3 shots. Pull the ball back and let go.</p>
       </div>
     </div>
+    <div class="call-in won" hidden>
+      <h2></h2>
+      <p class="real">One good shot gets people talking. Let&rsquo;s do it for real. The first call is free.</p>
+      <div class="sub">
+        <a class="btn" data-wa data-cheer href="https://wa.me/919702390894">Book a Discovery Call</a>
+        <button class="again" type="button">Play again</button>
+        <a class="dare" target="_blank" rel="noopener" href="https://wa.me/">Challenge a friend</a>
+      </div>
+    </div>
+    <button id="sling" type="button" aria-label="Take a shot. Pull back and let go, or press Enter."></button>
   </section>
 </main>
+
+<div class="note" role="status"></div>
 
 <footer class="foot">
   <div class="foot-name"><strong>Your Brand. <em>Our Shot.</em></strong><p>© <span data-year>2026</span> Good Shot Media. Mumbai, working across India.</p></div>
@@ -275,6 +310,23 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spa
   function rnd() { seed = (seed * 16807) % 2147483647; return seed / 2147483647; }
   function pick(list) { return list[Math.floor(rnd() * list.length)]; }
 
+  /* ---------- Mumbai time decides what the crowd is doing ---------- */
+  var mode = "day", chai = false, clock = $(".clock");
+  function mumbai() {
+    var now = new Date(), part = {};
+    try { new Intl.DateTimeFormat("en-GB", { timeZone: "Asia/Kolkata", hour: "2-digit", minute: "2-digit", month: "numeric", hourCycle: "h23" }).formatToParts(now).forEach(function (p) { part[p.type] = p.value; }); }
+    catch (e) { return null; }
+    return { h: +part.hour, m: part.minute, month: +part.month };
+  }
+  function setMode(force) {
+    var t = mumbai(); if (!t) return;
+    var h = t.h, m = t.m;
+    if (force === "morning") { h = 9; m = "10"; } if (force === "day" || force === "rain") { h = 15; m = "20"; } if (force === "night") { h = 1; m = "40"; }
+    var rainy = force ? force === "rain" : t.month >= 6 && t.month <= 9;
+    mode = h >= 23 || h < 6 ? "night" : rainy ? "rain" : h < 11 ? "morning" : "day";
+    clock.textContent = (h % 12 || 12) + ":" + m + (h < 12 ? " am" : " pm") + " in Mumbai. " + (mode === "night" ? "The city is asleep. Sid isn\u2019t." : mode === "rain" ? "Monsoon season. Umbrellas out." : mode === "morning" ? "Chai first, then customers." : h < 18 ? "Everyone\u2019s at work. So are we." : "One last idea before dinner.");
+  }
+
   var blendCache = {};
   function blend(a, b, t) {
     if (t <= .01) return a;
@@ -295,6 +347,7 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spa
       hair: pick(HAIR), wear: pick(WEAR), glasses: rnd() < .24, beard: rnd() < .22, wide: .92 + rnd() * .16,
       cool: { shirt: cool[0], skin: cool[1], hair: "#0A1829", trim: "#35506F" },
       warm: { shirt: pick(shirts), skin: pick(SKIN), hair: rnd() < .8 ? "#17212B" : "#35455B", trim: PAPER },
+      nap: Math.random() < .55, mug: Math.random() < .38, wet: Math.random() < .15, shade: Math.random() < .5 ? "#5B7396" : "#C9D0DA",
       heat: 0, hot: 0, hop: 0, vy: 0, lx: 0, ly: 0, blink: rnd() * 5, smile: 0, phase: rnd() * 6.28
     };
   }
@@ -308,6 +361,11 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spa
     if (f.beard && (style === "long" || style === "bun" || style === "bob")) style = "side";
     c.save(); c.translate(x, y - f.hop * r);
     c.lineCap = c.lineJoin = "round";
+    if (mode === "rain" && f.wet && f.row !== 0) {
+      c.strokeStyle = trim; c.lineWidth = .1 * r; c.beginPath(); c.moveTo(1.25 * r, 2.4 * r); c.lineTo(.5 * r, -2.5 * r); c.stroke();
+      c.fillStyle = f.hot ? ORANGE : f.shade; c.beginPath(); c.moveTo(-2.2 * r, -1.35 * r); c.bezierCurveTo(-1.7 * r, -3.4 * r, 2.4 * r, -3.6 * r, 3.1 * r, -1.75 * r);
+      c.quadraticCurveTo(2.2 * r, -2.1 * r, 1.4 * r, -1.62 * r); c.quadraticCurveTo(.5 * r, -2 * r, -.4 * r, -1.5 * r); c.quadraticCurveTo(-1.4 * r, -1.8 * r, -2.2 * r, -1.35 * r); c.fill();
+    }
     /* hair behind */
     c.fillStyle = hair;
     if (style === "long") { c.beginPath(); c.moveTo(-1.02 * W, 0); c.bezierCurveTo(-1.35 * W, -1.6 * r, 1.35 * W, -1.6 * r, 1.02 * W, 0); c.lineTo(1.12 * W, 1.9 * r); c.lineTo(-1.12 * W, 1.9 * r); c.fill(); }
@@ -345,7 +403,7 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spa
     /* face */
     var ex = lx * .26 * W, ey = ly * .2 * r - .02 * r, gap = (.34 - Math.abs(lx) * .03) * W;
     c.fillStyle = c.strokeStyle = ink;
-    var shut = f.blink > 0 && f.blink < .13;
+    var asleep = mode === 'night' && f.nap && !f.hot, shut = asleep || (f.blink > 0 && f.blink < .13);
     [-1, 1].forEach(function (side) {
       c.beginPath();
       if (shut) { c.lineWidth = .07 * r; c.moveTo(ex + side * gap - .1 * r, ey); c.lineTo(ex + side * gap + .1 * r, ey); c.stroke(); }
@@ -357,7 +415,21 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spa
     var my = ey + .57 * r, sm = f.smile;
     c.beginPath(); c.moveTo(ex - (.16 + sm * .1) * r, my - sm * .06 * r); c.quadraticCurveTo(ex, my + sm * .2 * r, ex + (.16 + sm * .1) * r, my - sm * .06 * r); c.stroke();
     if (f.glasses) { c.strokeStyle = ink; c.lineWidth = .065 * r; c.beginPath(); c.arc(ex - gap, ey, .25 * r, 0, 7); c.moveTo(ex + gap + .25 * r, ey); c.arc(ex + gap, ey, .25 * r, 0, 7); c.moveTo(ex - gap + .25 * r, ey); c.lineTo(ex + gap - .25 * r, ey); c.stroke(); }
+    if (asleep) {
+      c.fillStyle = "#C9D0DA"; c.font = "italic 400 " + r * .75 + "px 'Instrument Serif', serif";
+      var zt = (performance.now() / 2600 + f.phase) % 1; c.globalAlpha = calm ? .8 : Math.sin(zt * Math.PI); c.fillText("z", r * (.95 + zt * .3), r * (-.8 - zt * .7)); c.globalAlpha = 1;
+    }
+    if (chai || (mode === "morning" && f.mug)) glass(c, r, f, skin);
     c.restore();
+  }
+  /* A cutting chai, held up for a sip now and then */
+  function glass(c, r, f, skin) {
+    var sip = calm ? 0 : Math.pow(Math.max(0, Math.sin(performance.now() / 1500 + f.phase)), 6), x = .72 * r * (1 - sip * .8), y = (2 - sip * .98) * r, i;
+    c.fillStyle = skin; c.beginPath(); c.arc(x + .16 * r, y + .42 * r, .34 * r, 0, 7); c.fill();
+    c.fillStyle = WHITE; c.beginPath(); c.moveTo(x - .3 * r, y - .22 * r); c.lineTo(x + .3 * r, y - .22 * r); c.lineTo(x + .22 * r, y + .6 * r); c.lineTo(x - .22 * r, y + .6 * r); c.fill();
+    c.fillStyle = "#C2703C"; c.beginPath(); c.moveTo(x - .25 * r, y - .06 * r); c.lineTo(x + .25 * r, y - .06 * r); c.lineTo(x + .19 * r, y + .53 * r); c.lineTo(x - .19 * r, y + .53 * r); c.fill();
+    c.strokeStyle = skin; c.lineWidth = .14 * r; c.beginPath(); for (i = 0; i < 3; i++) { c.moveTo(x + .3 * r, y + (.2 + i * .15) * r); c.lineTo(x + .02 * r, y + (.2 + i * .15) * r); } c.stroke();
+    if (sip < .2 && r > 9) { c.strokeStyle = WHITE; c.globalAlpha = .55; c.lineWidth = .055 * r; c.beginPath(); for (i = -1; i < 2; i += 2) { var w = calm ? 0 : Math.sin(performance.now() / 420 + i + f.phase) * .1 * r; c.moveTo(x + i * .1 * r, y - .34 * r); c.quadraticCurveTo(x + i * .1 * r + w, y - .54 * r, x + i * .1 * r - w, y - .76 * r); } c.stroke(); c.globalAlpha = 1; }
   }
 
   function live(f, dt, tx, ty) {
@@ -444,7 +516,7 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spa
       var cost = Math.abs(f.x - want) / w * 12 - Math.min(clear / f.r, 1.6) * 2; if (cost < best) { best = cost; hero = f; }
     });
     stars.forEach(function (g) { var d = g.x - hero.x; if (g !== hero && g.row === pickRow + 1 && Math.abs(d) < hero.r * 2.7) g.x = hero.x + (d < 0 ? -1 : 1) * hero.r * 2.7; });
-    hero.hair = "side"; hero.wear = "collar"; hero.beard = false; hero.glasses = false; hero.hot = hero.heat = hero.smile = 1; hero.warm.shirt = ORANGE; hero.warm.skin = SKIN[1]; hero.warm.hair = "#17212B"; hero.warm.trim = PAPER;
+    hero.hair = "side"; hero.wear = "collar"; hero.beard = false; hero.glasses = false; hero.wet = hero.mug = true; hero.nap = false; hero.hot = hero.heat = hero.smile = 1; hero.warm.shirt = ORANGE; hero.warm.skin = SKIN[1]; hero.warm.hair = "#17212B"; hero.warm.trim = PAPER;
     /* the group on the orange field */
     var line = better.querySelector("em").getBoundingClientRect().bottom - o.canvas.getBoundingClientRect().top;
     var R = Math.min(w / ((small ? 3 : 7) * 3.05), h * .15, (h - line) / 5.7), many = Math.ceil(w / (R * 3.05) - .3); if (many % 2 === 0) many++;
@@ -482,11 +554,17 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spa
       if (want && !f.hot && !f.vy && !calm) f.vy = 3.1;
       f.hot = want;
       var l = f === hero ? look(f.x, y, o.near ? o.px : f.x, o.near ? o.py : y, 300) : look(f.x, y, px, py, 160);
+      if (mode === "night" && f.nap && !f.hot) l = [0, .8];
       live(f, dt, l[0], l[1]);
       draw(c, f, f.x, y + (1 - e) * f.r * 5 + Math.sin(o.t * 1.3 + f.phase) * f.r * .035, f.r, 5);
     });
     if (R < full - 1) rays(c, hx, hy, hero.r, calm ? 1 : clamp((o.t - 1.1) / .7) * (1 - part(p, .4, .46)), ORANGE);
     o.tap = null;
+    if (mode === "rain" && !calm && R < full - 1) {
+      c.strokeStyle = "#8FA3BE"; c.globalAlpha = .4; c.lineWidth = 1.5; c.beginPath();
+      for (var k = 0; k < w / 14; k++) { var rx = (k * 97.3) % (w + 80), ry = (k * 211.7 + o.t * (700 + k % 5 * 90)) % (h + 60) - 40; c.moveTo(rx, ry); c.lineTo(rx - 5, ry + 24); }
+      c.stroke(); c.globalAlpha = 1;
+    }
 
     if (R > 0) {
       c.save(); c.beginPath(); c.arc(hx, hy, R, 0, 7); c.clip(); c.fillStyle = ORANGE; c.fillRect(0, 0, w, h);
@@ -608,31 +686,114 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spa
   });
   new IntersectionObserver(function (e, ob) { if (e[0].isIntersecting) { steps.classList.add("in"); ob.disconnect(); } }, { threshold: .35 }).observe(steps);
 
-  /* ---------- 4. Everyone is a customer now ---------- */
-  var team;
+  /* ---------- 4. Take the shot: a small game ---------- */
+  var team, call = $("#call"), sling = $("#sling"), ask = $(".ask"), won = $(".won"), tally = $(".tally");
+  var game = { left: 3, score: 0, ball: null, pull: null, over: false, wait: 0 }, later = [];
   var squad = scene($("#team"), function (o) {
     seed = 41; team = [];
     var w = o.w, h = o.h, small = w < 700;
-    var floor = $("#call .sub").getBoundingClientRect().bottom - o.canvas.getBoundingClientRect().top;
-    var r0 = clamp(Math.min(w * .026, h * .05), 17, 40), y = Math.max(h * .56, floor + r0 * 2.1), row = 0;
+    var r0 = clamp(Math.min(w * .024, h * .044), 16, 36), y = h * (small ? .63 : .62), row = 0;
+    o.home = { x: small ? w * .5 : w * .72, y: y - r0 * (small ? 3.5 : 4.4), r: clamp(r0 * .82, 15, 26) };
     while (y < h + r0 * 2 && row < 9) {
       var r = r0 * (1 + row * .16), gap = r * 3.25, n = Math.ceil(w / gap) + 1;
-      for (var i = 0; i <= n; i++) { var f = person([ORANGE, ORANGE, PAPER, WHITE, "#F58F56", "#35455B"]); f.r = r; f.x = (i - .5 + (row % 2 ? .5 : 0)) * gap + (w - n * gap) / 2; f.y = y + (rnd() - .5) * r * .5; f.hot = f.heat = f.smile = 1; f.in = row * .1 + rnd() * .4; team.push(f); }
+      for (var i = 0; i <= n; i++) { var f = person([ORANGE, ORANGE, PAPER, WHITE, "#F58F56"]); f.r = r; f.row = row; f.x = (i - .5 + (row % 2 ? .5 : 0)) * gap + (w - n * gap) / 2; f.y = y + (rnd() - .5) * r * .5; f.in = row * .1 + rnd() * .4; team.push(f); }
       y += r * 2; row++;
     }
-    o.seen = o.seen || 0;
+    o.rows = row; o.seen = o.seen || 0; sling.style.left = o.home.x + "px"; sling.style.top = o.home.y + "px"; reset();
   }, function (o, dt) {
+    var c = o.c, H = o.home, R = H.r, g = game, k = Math.min(1, o.h / 760) * 1700, b = g.ball;
     if (o.canvas.getBoundingClientRect().top < innerHeight * .55) o.seen += dt;
-    var bx = o.near ? o.px : o.w * .2, by = o.near ? o.py : o.h * .3;
+    later = later.filter(function (x) { x.t -= dt; if (x.t <= 0) convert(x.f, false); return x.t > 0; });
+    /* the ball: falls row by row, bouncing off heads */
+    if (b) {
+      for (var s = 0; s < 3; s++) {
+        var q = dt / 3; b.vy += k * q; b.x += b.vx * q; b.y += b.vy * q;
+        if (b.x < R || b.x > o.w - R) { b.vx *= -.8; b.x = clamp(b.x, R, o.w - R); }
+        if (b.vy > 0) team.forEach(function (f) {
+          if (f.row <= b.row) return;
+          var dx = b.x - f.x, dy = b.y - f.y, d = Math.hypot(dx, dy), min = f.r * 1.12 + R;
+          if (d < min && dy < f.r * .2) { b.row = f.row; b.vy = -Math.sqrt(k * f.r * 3.6); b.vx = b.vx * .72 + dx / min * k * .16; b.hit = [b.x, b.y, 0]; convert(f, true); }
+        });
+      }
+      if (b.y > o.h + R * 3) { g.ball = null; g.wait = .7; }
+    } else if (g.wait > 0 && (g.wait -= dt) <= 0) { if (g.left > 0) sling.disabled = false; else finish(); }
+    var px = b ? b.x : g.pull ? H.x - g.pull[0] : o.near ? o.px : H.x, py = b ? b.y : g.pull ? H.y - g.pull[1] : o.near ? o.py : H.y;
     team.forEach(function (f) {
-      var t = calm ? 1 : clamp((o.seen - f.in) / .6), e = 1 - Math.pow(1 - t, 3) * Math.cos(t * 5);
-      if (o.tap && Math.hypot(f.x - o.tap[0], f.y - o.tap[1]) < f.r * 1.5 && !f.vy && !calm) f.vy = 4;
-      if (o.near && Math.hypot(f.x - o.px, f.y - o.py) < f.r * 1.4 && !f.vy && !calm) f.vy = 3;
-      var l = look(f.x, f.y, bx, by, 200); live(f, dt, l[0], l[1]);
-      draw(o.c, f, f.x, f.y + (1 - e) * f.r * 6 + Math.sin(o.t * 1.5 + f.phase) * f.r * .04, f.r, 5);
+      var t = calm ? 1 : clamp((o.seen - f.in) / .6), e = 1 - Math.pow(1 - t, 3) * Math.cos(t * 5), sleepy = mode === "night" && f.nap && !f.hot;
+      var l = sleepy ? [0, .8] : look(f.x, f.y, px, py, 200); live(f, dt, l[0], l[1]);
+      draw(c, f, f.x, f.y + (1 - e) * f.r * 6 + Math.sin(o.t * 1.5 + f.phase) * f.r * .04, f.r, 5);
     });
-    o.tap = null;
+    if (g.over) return;
+    /* the ball waiting, or pulled back */
+    if (b) {
+      if (b.hit) { b.hit[2] += dt * 4; if (b.hit[2] < 1) rays(c, b.hit[0], b.hit[1], R * .8, b.hit[2] * 2, ORANGE); }
+      c.fillStyle = ORANGE; c.beginPath(); c.arc(b.x, b.y, R, 0, 7); c.fill();
+    } else if (g.left > 0 && !(g.wait > 0)) {
+      var idle = calm || g.score || g.left < 3 ? 0 : Math.pow(Math.max(0, Math.sin(o.t * 1.5)), 2), p = g.pull || [-idle * 46, -idle * -34], bx = H.x + p[0], by = H.y + p[1], v = speed(p);
+      c.strokeStyle = "#5B7396"; c.lineWidth = 2; c.setLineDash([5, 6]); c.beginPath(); c.arc(H.x, H.y, R * 1.7, 0, 7); c.stroke(); c.setLineDash([]);
+      if (Math.hypot(p[0], p[1]) > 10) {
+        c.strokeStyle = PAPER; c.lineWidth = R * .16; c.beginPath(); c.moveTo(H.x - R * 1.7, H.y); c.lineTo(bx, by); c.lineTo(H.x + R * 1.7, H.y); c.stroke();
+        c.fillStyle = WHITE; for (var n = 1; n < 13; n++) { var u = n * .045; c.globalAlpha = (g.pull ? .95 : .5) * (1 - n / 14); c.beginPath(); c.arc(H.x + v[0] * u, H.y + v[1] * u + k * u * u / 2, R * .17, 0, 7); c.fill(); } c.globalAlpha = 1;
+      }
+      c.fillStyle = ORANGE; c.beginPath(); c.arc(bx, by, R, 0, 7); c.fill();
+      for (n = 1; n < g.left; n++) { c.globalAlpha = .55; c.beginPath(); c.arc(H.x + R * (2.2 + n * 1.15), H.y, R * .38, 0, 7); c.fill(); } c.globalAlpha = 1;
+    }
   });
+  function speed(p) { var k = Math.min(1, squad ? squad.h / 760 : 1) * 8.2; return [-p[0] * k, -p[1] * k]; }
+  function convert(f, direct) {
+    if (f.hot) { if (!f.vy) f.vy = 3; return; }
+    f.hot = 1; f.vy = direct ? 4.6 : 3.4; game.score++; tally.textContent = game.score + (game.score === 1 ? " customer" : " customers");
+    /* one happy customer tells the people around them */
+    if (direct) team.forEach(function (g) { var d = Math.hypot(g.x - f.x, g.y - f.y); if (g !== f && !g.hot && d < f.r * 4 && Math.random() < .42) later.push({ f: g, t: .16 + Math.random() * .3 }); });
+  }
+  function shoot(p) {
+    if (game.ball || game.left < 1) return; var v = speed(p), H = squad.home;
+    game.left--; sling.disabled = true; game.pull = null; game.ball = { x: H.x + p[0], y: H.y + p[1], vx: v[0], vy: v[1], row: -1 };
+  }
+  function finish() {
+    if (game.over) return; game.over = true; var n = game.score, every = team.filter(function (f) { return f.hot; }).length >= team.length;
+    $(".won h2").innerHTML = n ? (every ? "Everyone&rsquo;s in. <em>" + n + " customers.</em>" : n + (n === 1 ? " follower" : " followers") + " <em>became " + (n === 1 ? "a customer." : "customers.") + "</em>") : "So close. <em>Go again?</em>";
+    $(".dare").href = "https://wa.me/?text=" + encodeURIComponent("I turned " + n + " followers into customers in 3 shots. Beat me: https://goodshotmedia.in/#call");
+    $(".dare").hidden = !n; ask.hidden = true; sling.hidden = true; won.hidden = false;
+    team.forEach(function (f) { if (f.hot) setTimeout(function () { f.vy = 4; }, Math.random() * 400); });
+  }
+  function reset() {
+    later = []; game.left = 3; game.score = 0; game.ball = game.pull = null; game.over = false; game.wait = 0; tally.textContent = "3 shots. Pull the ball back and let go.";
+    team.forEach(function (f) { f.hot = 0; }); ask.hidden = false; won.hidden = true; sling.hidden = sling.disabled = false;
+  }
+  $(".again").addEventListener("click", function () { reset(); sling.focus({ preventScroll: true }); });
+  (function () {
+    var from = null;
+    sling.addEventListener("pointerdown", function (e) { from = [e.clientX, e.clientY]; sling.setPointerCapture(e.pointerId); game.pull = [0, 0]; });
+    sling.addEventListener("pointermove", function (e) {
+      if (!from) return; var x = e.clientX - from[0], y = e.clientY - from[1], d = Math.hypot(x, y) || 1, m = Math.min(d, 120) / d; game.pull = [x * m, y * m];
+    });
+    function lob() { var a = Math.random() * 1.7 - .85; return [-a * 80, 58 + Math.random() * 30]; }
+    sling.addEventListener("pointerup", function () { if (!from) return; from = null; var p = game.pull; shoot(Math.hypot(p[0], p[1]) > 14 ? p : lob()); });
+    sling.addEventListener("pointercancel", function () { from = null; game.pull = null; });
+    sling.addEventListener("click", function (e) { if (e.detail === 0) shoot(lob()); });
+  })();
+
+  /* ---------- Small surprises ---------- */
+  function crowds(fn) { [stars, group, people, team].forEach(function (l) { if (l) l.forEach(fn); }); }
+  function jump() { if (!calm) crowds(function (f) { setTimeout(function () { if (!f.vy) f.vy = 3.4 + Math.random() * 1.6; }, Math.random() * 350); }); }
+  /* they miss you when you switch tabs */
+  var title = document.title;
+  document.addEventListener("visibilitychange", function () {
+    if (document.hidden) document.title = "We saved your place"; else { document.title = title; setTimeout(jump, 250); }
+  });
+  /* type "chai", or tap the logo five times */
+  var typed = "", taps = [], note = $(".note"), brewing;
+  function chaiBreak() {
+    chai = true; typed = ""; taps = []; note.textContent = "Chai break. Back in 10."; note.classList.add("show"); jump(); clearInterval(brewing);
+    var n = 10; brewing = setInterval(function () { n--; note.textContent = n > 0 ? "Chai break. Back in " + n + "." : "Okay. Back to work."; if (n === 0) { chai = false; jump(); } if (n < -1) { clearInterval(brewing); note.classList.remove("show"); } }, 1000);
+  }
+  document.addEventListener("keydown", function (e) { if (e.key.length !== 1) return; typed = (typed + e.key.toLowerCase()).slice(-4); if (typed === "chai") chaiBreak(); });
+  $(".brand").addEventListener("click", function (e) {
+    e.preventDefault(); var now = Date.now(); taps = taps.filter(function (x) { return now - x < 3000; }); taps.push(now);
+    if (taps.length >= 5) chaiBreak(); else if (taps.length === 1) scrollTo({ top: 0, behavior: calm ? "auto" : "smooth" });
+  });
+  setMode(); setInterval(function () { if (!setMode.held) setMode(); }, 30000);
 
   /* The crowd jumps when you reach for the button */
   all("[data-cheer]").forEach(function (b) {
