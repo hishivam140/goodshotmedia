@@ -4,183 +4,217 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Good Shot Media | Marketing Consultancy & Growth Partner, Mumbai</title>
-<meta name="description" content="Good Shot Media helps founders, B2B and tech companies, and growing businesses turn marketing into qualified leads. Based in Mumbai, working across India.">
+<meta name="description" content="Good Shot Media helps founders, B2B and tech companies, and growing businesses turn marketing into customers. Based in Mumbai, working across India.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
-<script>document.documentElement.classList.add('js')</script>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
 <style>
 :root{
-  --taxi:#ffc414; --ink:#17140c; --white:#fff; --mist:#eef0f3;
-  --muted:#5b5a55; --blue:#1d3fe0;
+  --ink:#12131a; --white:#fff; --yellow:#ffc414; --blue:#2447f0; --mist:#e9ecf2; --coral:#ff6b4a;
   --pad:clamp(20px,5vw,80px);
   --display:'Bricolage Grotesque',sans-serif;
   --ease:cubic-bezier(.2,.8,.2,1);
 }
 *{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth}
-body{font:400 1.0625rem/1.6 'Instrument Sans',sans-serif;color:var(--ink);background:var(--white);overflow-x:hidden}
+body{font:400 1.0625rem/1.6 'Instrument Sans',sans-serif;color:var(--ink);background:var(--white);overflow-x:clip}
 a{color:inherit}
-:focus-visible{outline:3px solid var(--blue);outline-offset:4px}
-section{padding:clamp(72px,10vw,144px) var(--pad)}
-h1,h2,h3{font-family:var(--display);line-height:1.05;letter-spacing:-.025em;text-wrap:balance}
-h2{font-size:clamp(2.1rem,5vw,4.2rem);font-weight:800;max-width:16ch;margin-bottom:clamp(36px,5vw,72px)}
+:focus-visible{outline:3px solid var(--coral);outline-offset:4px}
+h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.04;letter-spacing:-.035em;text-wrap:balance}
 
 /* Header */
-header{position:sticky;top:0;z-index:10;background:var(--taxi);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 28px;padding:16px var(--pad)}
-.logo{font:800 1.3rem/1 var(--display);letter-spacing:-.03em;text-decoration:none}
-nav{display:flex;gap:clamp(18px,2.5vw,34px)}
-nav a{text-decoration:none;font-weight:600;padding:8px 0;background:linear-gradient(currentColor,currentColor) 0 90%/0 2px no-repeat;transition:background-size .3s var(--ease)}
-nav a:hover{background-size:100% 2px}
-
-/* Buttons */
-.btn{display:inline-block;padding:16px 26px;font-weight:600;text-decoration:none;background:var(--ink);color:var(--white);border:2px solid var(--ink);transition:background .25s,color .25s}
-.btn:hover{background:transparent;color:var(--ink)}
-.btn.line{background:transparent;color:var(--ink)}
-.btn.line:hover{background:var(--ink);color:var(--white)}
-.actions{display:flex;flex-wrap:wrap;gap:14px}
+header{position:fixed;inset:0 0 auto;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:16px var(--pad);color:var(--white);transition:background .3s,color .3s}
+header.solid{background:var(--white);color:var(--ink)}
+.logo{font:700 1.3rem/1 var(--display);letter-spacing:-.03em;text-decoration:none}
+nav{display:flex;align-items:center;gap:clamp(16px,2.5vw,34px)}
+nav a{text-decoration:none;font-weight:600;padding:8px 0}
+nav a:hover{text-decoration:underline;text-underline-offset:6px}
+nav .start{background:var(--yellow);color:var(--ink);padding:10px 20px;border-radius:99px}
 
 /* Hero */
-.hero{background:var(--taxi);min-height:calc(100svh - 72px);display:flex;flex-direction:column;justify-content:space-between;gap:56px;padding-top:clamp(48px,8vw,110px);padding-bottom:clamp(40px,5vw,72px)}
-h1{position:relative;font-size:clamp(3rem,11.2vw,10.5rem);font-weight:800;line-height:.98;letter-spacing:-.045em}
-.w{display:inline-block;transition:filter .5s var(--ease),opacity .5s}
-.js .w{filter:blur(.12em);opacity:.55}
-.js .w.sharp{filter:none;opacity:1}
-.likes{filter:blur(.05em);opacity:.6}
-.js .likes.done{filter:blur(.05em);opacity:.6}
-.js .likes.done:hover{filter:none;opacity:1}
-.focus{position:absolute;left:0;top:0;pointer-events:none;opacity:0;transition:transform .42s var(--ease),width .42s var(--ease),height .42s var(--ease),opacity .2s}
-.focus i{position:absolute;width:clamp(16px,2.4vw,34px);aspect-ratio:1;border:solid var(--blue);border-width:0}
-.focus i:nth-child(1){left:0;top:0;border-width:4px 0 0 4px}
-.focus i:nth-child(2){right:0;top:0;border-width:4px 4px 0 0}
-.focus i:nth-child(3){left:0;bottom:0;border-width:0 0 4px 4px}
-.focus i:nth-child(4){right:0;bottom:0;border-width:0 4px 4px 0}
-.hero-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:32px}
-.hero-foot p{font-size:clamp(1.1rem,1.6vw,1.4rem);line-height:1.45;max-width:38ch}
+.hero{position:relative;height:100svh;min-height:560px;background:var(--ink);color:var(--white);display:flex;align-items:flex-end;padding:100px var(--pad) clamp(36px,6vw,80px);overflow:hidden}
+.hero canvas,.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 15%,rgba(18,19,26,.85))}
+.hero h1{position:relative;z-index:1;font-size:clamp(2.7rem,8vw,7.4rem);max-width:13ch}
+.hero h1 span{display:block;overflow:hidden;padding-bottom:.12em;margin-bottom:-.12em}
+.hero h1 b{display:block;font-weight:inherit;animation:rise 1s var(--ease) both}
+.hero h1 span:nth-child(2) b{animation-delay:.12s}
+.hero h1 span:nth-child(3) b{animation-delay:.24s}
+@keyframes rise{from{transform:translateY(110%)}}
 
-/* Comparison */
-.row{display:grid;grid-template-columns:1fr 1.5fr;gap:8px 40px;align-items:baseline;padding:26px 0;border-top:1px solid #d5d5d2}
-.old{color:var(--muted)}
-.old span{background:linear-gradient(var(--blue),var(--blue)) 0 55%/100% 2px no-repeat;transition:background-size .8s .15s var(--ease)}
-.js .row:not(.in) .old span{background-size:0 2px}
-.new{font:500 clamp(1.35rem,2.5vw,2.1rem)/1.2 var(--display);letter-spacing:-.02em}
+/* Stacked features */
+.panel{position:sticky;top:0;min-height:100svh;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(24px,5vw,80px);padding:100px var(--pad) 56px;overflow:hidden}
+.panel h2{font-size:clamp(2.1rem,4.9vw,4.7rem);margin-bottom:24px}
+.panel p{font-size:1.15rem;max-width:40ch;margin-bottom:28px}
+.panel a{font-weight:600;text-underline-offset:6px;text-decoration-thickness:2px}
+.panel a:hover{text-decoration-thickness:4px}
+.panel svg{width:100%;max-height:68svh}
+.p1{background:var(--yellow)}
+.p2{background:var(--mist)}
+.p3{background:var(--blue);color:var(--white)}
+.p4{background:var(--white)}
+.p5{background:var(--coral)}
+.ring{transform-origin:200px 200px;animation:pulse 4s ease-in-out infinite alternate}
+.ring:nth-child(2){animation-delay:-1.3s}.ring:nth-child(3){animation-delay:-2.6s}
+@keyframes pulse{to{transform:scale(1.08)}}
+.stand{transform-origin:220px 180px;animation:stand 3s var(--ease) infinite alternate}
+@keyframes stand{from{transform:scale(.25)}40%,to{transform:scale(1)}}
+.voice rect{transform-box:fill-box;transform-origin:center;animation:talk 1.1s ease-in-out infinite alternate}
+.voice rect:nth-child(2n){animation-duration:.8s}.voice rect:nth-child(3n){animation-duration:1.5s}
+@keyframes talk{from{transform:scaleY(.25)}}
+.bars rect{transform-box:fill-box;transform-origin:bottom;animation:grow 3.2s var(--ease) infinite alternate}
+.bars rect:nth-child(2){animation-delay:.12s}.bars rect:nth-child(3){animation-delay:.24s}.bars rect:nth-child(4){animation-delay:.36s}
+@keyframes grow{from{transform:scaleY(.12)}60%,to{transform:none}}
+.orbit{transform-origin:200px 200px;animation:spin 18s linear infinite}
+.orbit.back{animation-duration:28s;animation-direction:reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* Statement */
+.statement{position:relative;background:var(--ink);color:var(--white);padding:clamp(110px,18vw,240px) var(--pad)}
+.statement h2{font-size:clamp(2.7rem,8.6vw,8.2rem);max-width:12ch}
+.statement h2 span{opacity:var(--o,1)}
+.statement p{font-size:1.25rem;max-width:44ch;margin-top:44px}
 
 /* Services */
-.services{background:var(--mist)}
-.service{display:grid;grid-template-columns:1.3fr 1fr auto;gap:10px 40px;align-items:center;margin:0 calc(var(--pad)*-1);padding:30px var(--pad);text-decoration:none;background:linear-gradient(var(--taxi),var(--taxi)) 0 0/0 100% no-repeat;transition:background-size .5s var(--ease)}
-.service:hover,.service:focus-visible{background-size:100% 100%}
-.service h3{font-size:clamp(1.6rem,3.4vw,2.9rem);font-weight:800}
-.service svg{width:34px;transition:transform .4s var(--ease)}
-.service:hover svg{transform:translateX(10px)}
+.services{position:relative;background:var(--white);padding:clamp(80px,11vw,150px) var(--pad)}
+.services>h2{font-size:clamp(2.1rem,5vw,4.4rem);margin-bottom:clamp(40px,6vw,80px)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:48px}
+.cols h3{font-size:1.9rem;padding-bottom:20px;border-bottom:3px solid var(--ink)}
+.cols ul{list-style:none;padding:0}
+.cols li{padding:14px 0;border-bottom:1px solid #d3d6de;font-size:1.1rem}
 
-/* Process */
-.process{background:var(--ink);color:var(--white)}
-.steps{list-style:none;padding:0}
-.steps li{display:grid;grid-template-columns:1.2fr 1fr;gap:10px 40px;align-items:baseline;padding:clamp(22px,3.5vw,44px) 0}
-.steps h3{font-size:clamp(2.8rem,9vw,8rem);font-weight:800;letter-spacing:-.045em;transition:color .5s,filter .5s}
-.steps p{max-width:36ch;color:#d9d7d0}
-.js .steps li:not(.on) h3{color:#77736a;filter:blur(3px)}
-.steps li.on h3{color:var(--taxi)}
-
-/* Principles */
-.principles{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:48px}
-.principles h3{font-size:1.75rem;font-weight:800;margin-bottom:12px}
-.principles p{color:var(--muted);max-width:34ch}
+/* Moving strip */
+.strip{background:var(--yellow);padding:34px 0;overflow:hidden}
+.track{display:flex;width:max-content;animation:slide 34s linear infinite}
+.strip:hover .track{animation-play-state:paused}
+.track p{font:700 clamp(2rem,5vw,4.2rem)/1.1 var(--display);letter-spacing:-.035em;white-space:nowrap}
+.track span{padding-right:1.4em}
+@keyframes slide{to{transform:translateX(-50%)}}
 
 /* Closing */
-.close{background:var(--taxi)}
-.close h2{font-size:clamp(2.8rem,9vw,8rem);max-width:11ch;margin-bottom:28px;letter-spacing:-.045em}
-.close p{font-size:1.2rem;max-width:42ch;margin-bottom:34px}
-footer{background:var(--ink);color:var(--white);padding:48px var(--pad);display:flex;flex-wrap:wrap;justify-content:space-between;gap:28px}
-footer a{display:block;padding:4px 0;overflow-wrap:anywhere}
+.close{padding:clamp(90px,14vw,190px) var(--pad)}
+.close h2{font-size:clamp(3rem,11vw,10.5rem);max-width:9ch;margin-bottom:32px}
+.close p{font-size:1.2rem;max-width:42ch;margin-bottom:32px}
+.btn{display:inline-block;background:var(--ink);color:var(--white);font-weight:600;text-decoration:none;padding:18px 32px;border-radius:99px;margin:0 10px 12px 0;transition:background .25s}
+.btn:hover{background:var(--blue)}
+.btn.line{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.btn.line:hover{background:var(--ink);color:var(--white)}
+footer{background:var(--ink);color:var(--white);padding:52px var(--pad);display:flex;flex-wrap:wrap;justify-content:space-between;gap:28px}
+footer a:not(.logo){display:block;padding:4px 0;overflow-wrap:anywhere}
 
-@media(max-width:720px){
-  header .btn{display:none}
-  .row,.steps li,.service{grid-template-columns:1fr}
-  .service svg{display:none}
+@media(max-width:760px){
+  header{padding-block:12px}
+  .logo{font-size:1.05rem}
+  nav{gap:14px;font-size:.92rem}
+  nav .start{padding:8px 14px}
+  nav .extra{display:none}
+  .panel{grid-template-columns:1fr;align-content:center;padding-top:84px}
+  .panel svg{max-height:34svh;order:-1}
 }
+@media(max-height:560px){.panel{position:relative}}
 @media(prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  *{transition:none!important}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .track{width:auto}.track p{white-space:normal;padding:0 var(--pad)}.track p+p{display:none}
 }
 </style>
 </head>
 <body>
 
-<header>
+<header id="top">
   <a class="logo" href="index.html">Good Shot Media</a>
   <nav aria-label="Main">
     <a href="services.html">Services</a>
     <a href="about.html">About</a>
-    <a href="contact.html">Contact</a>
+    <a class="extra" href="contact.html">Contact</a>
+    <a class="start" href="https://wa.me/919702390894">WhatsApp</a>
   </nav>
-  <a class="btn" href="https://wa.me/919702390894">Chat on WhatsApp</a>
 </header>
 
 <main>
-<section class="hero">
-  <h1 id="headline">
-    <span class="w">Marketing</span> <span class="w">aimed</span> <span class="w">at</span> <span class="w" id="target">leads,</span> <span class="w">not</span> <span class="w likes">likes.</span>
-    <span class="focus" id="focus" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-  </h1>
-  <div class="hero-foot">
-    <p>We help founders, B2B and tech companies, and growing businesses turn marketing into a source of real customers.</p>
-    <div class="actions">
-      <a class="btn" href="https://wa.me/919702390894">Chat on WhatsApp</a>
-      <a class="btn line" href="services.html">See what we do</a>
-    </div>
-  </div>
+<section class="hero" id="hero">
+  <!-- When you have a showreel, replace the canvas line with:
+       <video src="showreel.mp4" autoplay muted loop playsinline></video> -->
+  <canvas id="lights" aria-hidden="true"></canvas>
+  <h1><span><b>We point your</b></span> <span><b>marketing at</b></span> <span><b>real customers.</b></span></h1>
 </section>
 
-<section>
-  <h2>Not another agency. A growth partner.</h2>
-  <div class="row reveal"><p class="old"><span>Starts with a content calendar</span></p><p class="new">We start with your business goal</p></div>
-  <div class="row reveal"><p class="old"><span>Reports likes and reach</span></p><p class="new">We report leads and what each one cost</p></div>
-  <div class="row reveal"><p class="old"><span>Runs the same playbook for everyone</span></p><p class="new">We build your positioning from scratch</p></div>
-  <div class="row reveal"><p class="old"><span>Splits work into separate teams</span></p><p class="new">We run it as one connected system</p></div>
-  <div class="row reveal"><p class="old"><span>Hands you to a junior team</span></p><p class="new">Our founders stay involved</p></div>
+<div>
+  <section class="panel p1">
+    <div>
+      <h2>Good product, but no clear way to market?</h2>
+      <p>We work out who to sell to, what to say and where to say it, then build the launch around that.</p>
+      <a href="services.html#gtm">Go-to-market and growth strategy</a>
+    </div>
+    <svg viewBox="0 0 400 400" aria-hidden="true"><circle class="ring" cx="200" cy="200" r="170" fill="none" stroke="#12131a" stroke-width="26"/><circle class="ring" cx="200" cy="200" r="112" fill="none" stroke="#12131a" stroke-width="26"/><circle class="ring" cx="200" cy="200" r="54" fill="#ff6b4a"/></svg>
+  </section>
+
+  <section class="panel p2">
+    <div>
+      <h2>Sounding like everyone else in your category?</h2>
+      <p>We find what sets you apart and put it in words your buyers understand the first time.</p>
+      <a href="services.html#positioning">B2B and tech positioning</a>
+    </div>
+    <svg viewBox="0 0 400 400" aria-hidden="true"><defs><pattern id="dots" width="40" height="40" patternUnits="userSpaceOnUse"><circle cx="20" cy="20" r="9" fill="#aab0c0"/></pattern></defs><rect width="400" height="400" fill="url(#dots)"/><circle class="stand" cx="220" cy="180" r="92" fill="#2447f0"/></svg>
+  </section>
+
+  <section class="panel p3">
+    <div>
+      <h2>Buyers trust people. Do they know you?</h2>
+      <p>We turn what you know into content that builds trust before the first sales call.</p>
+      <a href="services.html">Content, social and founder branding</a>
+    </div>
+    <svg viewBox="0 0 400 400" aria-hidden="true"><g class="voice" fill="#ffc414"><rect x="10" y="140" width="28" height="120" rx="14"/><rect x="54" y="90" width="28" height="220" rx="14"/><rect x="98" y="40" width="28" height="320" rx="14"/><rect x="142" y="110" width="28" height="180" rx="14"/><rect x="186" y="20" width="28" height="360" rx="14"/><rect x="230" y="80" width="28" height="240" rx="14"/><rect x="274" y="50" width="28" height="300" rx="14"/><rect x="318" y="120" width="28" height="160" rx="14"/><rect x="362" y="150" width="28" height="100" rx="14"/></g></svg>
+  </section>
+
+  <section class="panel p4">
+    <div>
+      <h2>Spending on ads and unsure what comes back?</h2>
+      <p>We run campaigns against lead quality and cost, so you can see what your money is doing.</p>
+      <a href="services.html">Performance marketing</a>
+    </div>
+    <svg viewBox="0 0 400 400" aria-hidden="true"><g class="bars"><rect x="10" y="280" width="80" height="110" fill="#12131a"/><rect x="110" y="205" width="80" height="185" fill="#12131a"/><rect x="210" y="120" width="80" height="270" fill="#12131a"/><rect x="310" y="20" width="80" height="370" fill="#ff6b4a"/></g></svg>
+  </section>
+
+  <section class="panel p5">
+    <div>
+      <h2>Your customers already listen to someone.</h2>
+      <p>We match you with creators who suit your audience, and plan the work around your goal.</p>
+      <a href="services.html">Influencer partnerships</a>
+    </div>
+    <svg viewBox="0 0 400 400" aria-hidden="true"><g fill="none" stroke="#12131a" stroke-width="3"><circle cx="200" cy="200" r="105"/><circle cx="200" cy="200" r="170"/></g><circle cx="200" cy="200" r="54" fill="#12131a"/><g class="orbit"><circle cx="200" cy="95" r="24" fill="#fff"/><circle cx="291" cy="252" r="16" fill="#ffc414"/></g><g class="orbit back"><circle cx="200" cy="30" r="20" fill="#ffc414"/><circle cx="53" cy="285" r="27" fill="#fff"/><circle cx="347" cy="285" r="15" fill="#12131a"/></g></svg>
+  </section>
+</div>
+
+<section class="statement">
+  <h2 id="statement">Applause is nice. Customers pay the bills.</h2>
+  <p>So we start with your business goal, keep our founders involved, and judge the work by the leads it brings in.</p>
 </section>
 
 <section class="services">
-  <h2>What we do</h2>
-  <a class="service" href="services.html#gtm"><h3>Go-to-market and growth</h3><p>Decide who to sell to, what to say and where to say it.</p><svg viewBox="0 0 34 20" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M0 10h31M22 1l9 9-9 9"/></svg></a>
-  <a class="service" href="services.html#positioning"><h3>B2B and tech positioning</h3><p>Make a complex product easy to understand and easy to buy.</p><svg viewBox="0 0 34 20" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M0 10h31M22 1l9 9-9 9"/></svg></a>
-  <a class="service" href="services.html"><h3>Content and founder branding</h3><p>Turn what you know into a reason for buyers to trust you.</p><svg viewBox="0 0 34 20" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M0 10h31M22 1l9 9-9 9"/></svg></a>
-  <a class="service" href="services.html"><h3>Performance marketing</h3><p>Run paid campaigns judged on lead quality and cost.</p><svg viewBox="0 0 34 20" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M0 10h31M22 1l9 9-9 9"/></svg></a>
-  <a class="service" href="services.html"><h3>Influencer partnerships</h3><p>Work with creators your customers already listen to.</p><svg viewBox="0 0 34 20" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M0 10h31M22 1l9 9-9 9"/></svg></a>
+  <h2>What we can do for you</h2>
+  <div class="cols">
+    <div><h3>Find your place</h3><ul><li>Go-to-market planning</li><li>Growth strategy</li><li>B2B and tech positioning</li></ul></div>
+    <div><h3>Get known</h3><ul><li>Content</li><li>Social media</li><li>Founder branding</li></ul></div>
+    <div><h3>Bring customers in</h3><ul><li>Performance marketing</li><li>Influencer partnerships</li></ul></div>
+  </div>
 </section>
 
-<section class="process">
-  <h2>How we work</h2>
-  <ol class="steps">
-    <li><h3>Diagnose</h3><p>We look at your business, your buyers and what your marketing is doing today.</p></li>
-    <li><h3>Position</h3><p>We agree on who you are for and why they should choose you.</p></li>
-    <li><h3>Launch</h3><p>We put the plan live across the channels that suit your buyers.</p></li>
-    <li><h3>Compound</h3><p>We keep what works, cut what doesn't and build on the results.</p></li>
-  </ol>
-</section>
-
-<section>
-  <h2>What we believe</h2>
-  <div class="principles">
-    <div><h3>Clarity before content</h3><p>If the message is unclear, posting more of it won't help.</p></div>
-    <div><h3>Systems over stunts</h3><p>One viral post fades. A working system keeps bringing people in.</p></div>
-    <div><h3>Revenue is the scoreboard</h3><p>We judge our work by what it does for your business.</p></div>
+<section class="strip" aria-label="Who we work with">
+  <div class="track">
+    <p><span>Ambitious founders</span><span>B2B and tech companies</span><span>Growing businesses</span></p>
+    <p aria-hidden="true"><span>Ambitious founders</span><span>B2B and tech companies</span><span>Growing businesses</span></p>
   </div>
 </section>
 
 <section class="close">
-  <h2>Ready to take the shot?</h2>
+  <h2>Take the shot.</h2>
   <p>Tell us what you're trying to grow. The first call is free, with no obligation.</p>
-  <div class="actions">
-    <a class="btn" href="https://wa.me/919702390894">Chat on WhatsApp</a>
-    <a class="btn line" href="contact.html">Send a brief</a>
-  </div>
+  <a class="btn" href="https://wa.me/919702390894">Chat on WhatsApp</a>
+  <a class="btn line" href="contact.html">Send a brief</a>
 </section>
 </main>
 
 <footer>
-  <div><p class="logo">Good Shot Media</p><p>Mumbai, working with brands across India</p></div>
+  <div><a class="logo" href="index.html">Good Shot Media</a><p>Mumbai, working with brands across India</p></div>
   <div><a href="tel:+919702390894">+91 97023 90894</a><a href="mailto:goodshotmedia.in@gmail.com">goodshotmedia.in@gmail.com</a></div>
   <p>© 2026 Good Shot Media</p>
 </footer>
@@ -188,48 +222,75 @@ footer a{display:block;padding:4px 0;overflow-wrap:anywhere}
 <script>
 (() => {
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const words = [...document.querySelectorAll('.w')];
-  const frame = document.getElementById('focus');
-  const target = document.getElementById('target');
-  const wait = ms => new Promise(r => setTimeout(r, ms));
-  let current = target;
+  const hero = document.getElementById('hero');
 
-  function aim(word) {
-    current = word;
-    const p = Math.max(6, word.offsetHeight * .06);
-    frame.style.width = word.offsetWidth + p * 2 + 'px';
-    frame.style.height = word.offsetHeight + p * 2 + 'px';
-    frame.style.transform = `translate(${word.offsetLeft - p}px,${word.offsetTop - p}px)`;
-    frame.style.opacity = 1;
+  // Header turns white after the hero
+  const head = document.getElementById('top');
+  const setHead = () => head.classList.toggle('solid', scrollY > hero.offsetHeight - 80);
+
+  // Statement lights up word by word
+  const line = document.getElementById('statement');
+  const words = line.textContent.split(' ').map(t => {
+    const s = document.createElement('span'); s.textContent = t; return s;
+  });
+  line.textContent = '';
+  words.forEach((s, i) => line.append(i ? ' ' : '', s));
+  const setWords = () => {
+    if (still) return;
+    const r = line.getBoundingClientRect();
+    const p = (innerHeight * .85 - r.top) / (innerHeight * .6);
+    words.forEach((s, i) => s.style.setProperty('--o', Math.min(1, Math.max(.2, p * words.length - i))));
+  };
+  const onScroll = () => { setHead(); setWords(); };
+  addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  // City lights
+  const canvas = document.getElementById('lights');
+  if (!canvas) return;
+  const ctx = canvas.getContext('2d');
+  const colours = ['255,196,20', '255,107,74', '255,236,190', '70,105,255'];
+  let w, h, visible = true, mouse = null;
+  const lights = Array.from({ length: 75 }, () => ({
+    x: Math.random(), y: Math.random() * .85, s: .4 + Math.random(),
+    v: (Math.random() < .5 ? -1 : 1) * (.00015 + Math.random() * .0004),
+    c: colours[Math.floor(Math.random() * colours.length)], t: Math.random() * 6.28
+  }));
+
+  function size() {
+    const d = Math.min(devicePixelRatio || 1, 2);
+    w = canvas.clientWidth; h = canvas.clientHeight;
+    canvas.width = w * d; canvas.height = h * d;
+    ctx.setTransform(d, 0, 0, d, 0, 0);
+    if (still) draw(0);
   }
-
-  async function play() {
-    if (document.fonts) await Promise.race([document.fonts.ready, wait(1500)]);
-    if (!still) {
-      for (const word of words) {
-        aim(word);
-        await wait(260);
-        if (!word.classList.contains('likes')) word.classList.add('sharp');
-        await wait(120);
-      }
+  function draw(time) {
+    ctx.clearRect(0, 0, w, h);
+    ctx.globalCompositeOperation = 'lighter';
+    for (const l of lights) {
+      if (!still) l.x = (l.x + l.v + 1.2) % 1.2;
+      const x = (l.x - .1) * w, y = l.y * h;
+      let blur = .55 + .45 * Math.sin(time / 2600 + l.t);
+      if (mouse) blur *= Math.min(1, Math.hypot(x - mouse.x, y - mouse.y) / 280);
+      const r = (5 + blur * Math.min(w, h) * .075) * l.s;
+      const a = .8 - blur * .62;
+      ctx.beginPath(); ctx.arc(x, y, r, 0, 6.283);
+      ctx.fillStyle = `rgba(${l.c},${a})`; ctx.fill();
+      ctx.lineWidth = 1.5; ctx.strokeStyle = `rgba(${l.c},${a * .7})`; ctx.stroke();
     }
-    words.forEach(w => w.classList.add(w.classList.contains('likes') ? 'done' : 'sharp'));
-    aim(target);
-    words.forEach(w => w.addEventListener('pointerenter', () => aim(w)));
-    document.getElementById('headline').addEventListener('pointerleave', () => aim(target));
   }
-  play();
-  addEventListener('resize', () => aim(current));
-
-  const reveal = new IntersectionObserver(entries => entries.forEach(e => {
-    if (e.isIntersecting) { e.target.classList.add('in'); reveal.unobserve(e.target); }
-  }), { threshold: .6 });
-  document.querySelectorAll('.reveal').forEach(el => reveal.observe(el));
-
-  const steps = new IntersectionObserver(entries => entries.forEach(e => {
-    if (e.isIntersecting) e.target.classList.add('on');
-  }), { rootMargin: '0px 0px -35% 0px' });
-  document.querySelectorAll('.steps li').forEach(el => steps.observe(el));
+  function loop(time) { if (visible) draw(time); requestAnimationFrame(loop); }
+  size();
+  addEventListener('resize', size);
+  hero.addEventListener('pointermove', e => {
+    const r = hero.getBoundingClientRect();
+    mouse = { x: e.clientX - r.left, y: e.clientY - r.top };
+  });
+  hero.addEventListener('pointerleave', () => mouse = null);
+  if (!still) {
+    new IntersectionObserver(([e]) => visible = e.isIntersecting).observe(hero);
+    requestAnimationFrame(loop);
+  }
 })();
 </script>
 </body>
