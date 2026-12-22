@@ -5,6 +5,9 @@
   var MESSAGE = "Hi Good Shot Media! I'd like to book a discovery call.";
   var root = document.documentElement;
   var all = function (s) { return Array.prototype.slice.call(document.querySelectorAll(s)); };
+  var clamp = function (n) { return Math.min(1, Math.max(0, n)); };
+  var calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var canWatch = "IntersectionObserver" in window;
 
   // WhatsApp links with a pre-filled message
   all("[data-wa]").forEach(function (a) {
@@ -12,7 +15,6 @@
     a.target = "_blank";
     a.rel = "noopener";
   });
-
   all("[data-year]").forEach(function (el) { el.textContent = new Date().getFullYear(); });
 
   // Mobile menu
@@ -30,10 +32,75 @@
     window.matchMedia("(min-width: 961px)").addEventListener("change", function () { setMenu(false); });
   }
 
-  // One-time scroll moments
+  // Split headlines into words
+  function split(el) {
+    var i = 0;
+    (function walk(node) {
+      Array.prototype.slice.call(node.childNodes).forEach(function (child) {
+        if (child.nodeType === 1) { walk(child); return; }
+        if (child.nodeType !== 3) return;
+        var out = document.createDocumentFragment();
+        child.textContent.split(/(\s+)/).forEach(function (part) {
+          if (!part) return;
+          if (/^\s+$/.test(part)) { out.appendChild(document.createTextNode(" ")); return; }
+          var word = document.createElement("span"), inner = document.createElement("span");
+          word.className = "w";
+          inner.textContent = part;
+          inner.style.setProperty("--i", i++);
+          word.appendChild(inner);
+          out.appendChild(word);
+        });
+        node.replaceChild(out, child);
+      });
+    })(el);
+    el.classList.add("watch");
+  }
+
+  if (!calm && canWatch) {
+    root.classList.add("motion");
+    all("main h2:not(.belief), .chap h3").forEach(split);
+    all(".chap").forEach(function (el) { el.classList.add("watch"); });
+
+    // Scroll-driven moments
+    var shot = document.querySelector(".shot");
+    var next = document.querySelector(".shot-next");
+    var burst = document.querySelector(".shot .burst");
+    var rows = all(".rows a");
+    var queued = false;
+
+    var aim = function () {
+      if (!shot) return;
+      var stage = next.getBoundingClientRect(), b = burst.getBoundingClientRect();
+      next.style.setProperty("--x", (b.left + b.width / 2 - stage.left) + "px");
+      next.style.setProperty("--y", (b.top + b.height / 2 - stage.top) + "px");
+    };
+    var draw = function () {
+      queued = false;
+      if (shot) {
+        var r = shot.getBoundingClientRect();
+        var done = clamp((84 - r.top) / (r.height - (innerHeight - 84)));
+        var open = clamp((done - .05) / .5);
+        next.style.setProperty("--p", (open * open).toFixed(4));
+        next.style.setProperty("--q", clamp((done - .4) / .35).toFixed(4));
+      }
+      rows.forEach(function (row, i) {
+        var top = row.parentElement.getBoundingClientRect().top + row.offsetTop - row.parentElement.offsetTop;
+        var left = 1 - clamp((innerHeight - top) / (innerHeight * .5));
+        row.style.setProperty("--shift", (left * (i % 2 ? 22 : -22)).toFixed(2) + "vw");
+      });
+    };
+    var ask = function () { if (!queued) { queued = true; requestAnimationFrame(draw); } };
+    addEventListener("scroll", ask, { passive: true });
+    addEventListener("resize", function () { aim(); ask(); });
+    if (document.fonts) document.fonts.ready.then(aim);
+    aim();
+    draw();
+  }
+
+  // One-time reveals
   var watched = all(".watch");
   var wa = document.querySelector(".wa");
-  if (!("IntersectionObserver" in window)) {
+  if (!canWatch) {
     watched.forEach(function (el) { el.classList.add("in"); });
     if (wa) wa.classList.add("show");
     return;
@@ -42,10 +109,10 @@
     entries.forEach(function (e) {
       if (e.isIntersecting) { e.target.classList.add("in"); once.unobserve(e.target); }
     });
-  }, { threshold: 0.25 });
+  }, { threshold: 0.2 });
   watched.forEach(function (el) { once.observe(el); });
 
-  // Hide the WhatsApp button where a call to action is already on screen
+  // WhatsApp button hides where a call to action is already on screen
   if (wa) {
     var visible = new Set();
     var zones = new IntersectionObserver(function (entries) {
