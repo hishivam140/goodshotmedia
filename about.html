@@ -503,7 +503,7 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spa
     hello.style.opacity = 1 - away; hello.style.transform = away ? "translateY(" + -away * 10 + "vh)" : ""; hello.style.visibility = away > .98 ? "hidden" : "";
     answer.style.opacity = come; answer.style.webkitMaskImage = answer.style.maskImage = R > 0 ? 'radial-gradient(circle at ' + o.dot[0].toFixed(1) + 'px ' + o.dot[1].toFixed(1) + 'px, transparent ' + R.toFixed(1) + 'px, #000 ' + (R + 1).toFixed(1) + 'px)' : 'none'; Array.prototype.forEach.call(answer.children, function (e) { e.style.transform = "translateY(" + (1 - come) * 10 + "vh)"; }); answer.style.visibility = come < .01 ? "hidden" : "";
     mean.style.clipPath = "circle(" + R.toFixed(1) + "px at " + o.dot[0].toFixed(1) + "px " + o.dot[1].toFixed(1) + "px)";
-    covered = R > Math.hypot(o.dot[0], o.dot[1]); head.classList.toggle("past", p > .08);
+    var full_ = R > Math.hypot(o.dot[0], o.dot[1]); if (full_ !== covered) { covered = full_; tone(); } head.classList.toggle("past", p > .08);
     folk.forEach(function (f) {
       var g = f.at[now];
       if (f.wait > 0) f.wait -= dt;
@@ -636,6 +636,7 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spa
   /* ---------- Header colour follows the page ---------- */
   var toned = all("section[data-tone]");
   function tone() {
+    if (!toned) return;
     var now = covered ? "shot" : "clear";
     toned.forEach(function (s) { if (s.getBoundingClientRect().top <= 42) now = s.dataset.tone; });
     if (head.dataset.tone !== now) head.dataset.tone = now;
