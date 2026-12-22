@@ -1,297 +1,195 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Good Shot Media | Marketing Consultancy & Growth Partner, Mumbai</title>
-<meta name="description" content="Good Shot Media helps founders, B2B and tech companies, and growing businesses turn marketing into customers. Based in Mumbai, working across India.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
-<style>
-:root{
-  --ink:#12131a; --white:#fff; --yellow:#ffc414; --blue:#2447f0; --mist:#e9ecf2; --coral:#ff6b4a;
-  --pad:clamp(20px,5vw,80px);
-  --display:'Bricolage Grotesque',sans-serif;
-  --ease:cubic-bezier(.2,.8,.2,1);
-}
-*{box-sizing:border-box;margin:0}
-body{font:400 1.0625rem/1.6 'Instrument Sans',sans-serif;color:var(--ink);background:var(--white);overflow-x:clip}
-a{color:inherit}
-:focus-visible{outline:3px solid var(--coral);outline-offset:4px}
-h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.04;letter-spacing:-.035em;text-wrap:balance}
-
-/* Header */
-header{position:fixed;inset:0 0 auto;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:16px var(--pad);color:var(--white);transition:background .3s,color .3s}
-header.solid{background:var(--white);color:var(--ink)}
-.logo{font:700 1.3rem/1 var(--display);letter-spacing:-.03em;text-decoration:none}
-nav{display:flex;align-items:center;gap:clamp(16px,2.5vw,34px)}
-nav a{text-decoration:none;font-weight:600;padding:8px 0}
-nav a:hover{text-decoration:underline;text-underline-offset:6px}
-nav .start{background:var(--yellow);color:var(--ink);padding:10px 20px;border-radius:99px}
-
-/* Hero */
-.hero{position:relative;height:100svh;min-height:560px;background:var(--ink);color:var(--white);display:flex;align-items:flex-end;padding:100px var(--pad) clamp(36px,6vw,80px);overflow:hidden}
-.hero canvas,.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 15%,rgba(18,19,26,.85))}
-.hero h1{position:relative;z-index:1;font-size:clamp(2.7rem,8vw,7.4rem);max-width:13ch}
-.hero h1 span{display:block;overflow:hidden;padding-bottom:.12em;margin-bottom:-.12em}
-.hero h1 b{display:block;font-weight:inherit;animation:rise 1s var(--ease) both}
-.hero h1 span:nth-child(2) b{animation-delay:.12s}
-.hero h1 span:nth-child(3) b{animation-delay:.24s}
-@keyframes rise{from{transform:translateY(110%)}}
-
-/* Stacked features */
-.panel{position:sticky;top:0;min-height:100svh;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(24px,5vw,80px);padding:100px var(--pad) 56px;overflow:hidden}
-.panel h2{font-size:clamp(2.1rem,4.9vw,4.7rem);margin-bottom:24px}
-.panel p{font-size:1.15rem;max-width:40ch;margin-bottom:28px}
-.panel a{font-weight:600;text-underline-offset:6px;text-decoration-thickness:2px}
-.panel a:hover{text-decoration-thickness:4px}
-.panel svg{width:100%;max-height:68svh}
-.p1{background:var(--yellow)}
-.p2{background:var(--mist)}
-.p3{background:var(--blue);color:var(--white)}
-.p4{background:var(--white)}
-.p5{background:var(--coral)}
-.ring{transform-origin:200px 200px;animation:pulse 4s ease-in-out infinite alternate}
-.ring:nth-child(2){animation-delay:-1.3s}.ring:nth-child(3){animation-delay:-2.6s}
-@keyframes pulse{to{transform:scale(1.08)}}
-.stand{transform-origin:220px 180px;animation:stand 3s var(--ease) infinite alternate}
-@keyframes stand{from{transform:scale(.25)}40%,to{transform:scale(1)}}
-.voice rect{transform-box:fill-box;transform-origin:center;animation:talk 1.1s ease-in-out infinite alternate}
-.voice rect:nth-child(2n){animation-duration:.8s}.voice rect:nth-child(3n){animation-duration:1.5s}
-@keyframes talk{from{transform:scaleY(.25)}}
-.bars rect{transform-box:fill-box;transform-origin:bottom;animation:grow 3.2s var(--ease) infinite alternate}
-.bars rect:nth-child(2){animation-delay:.12s}.bars rect:nth-child(3){animation-delay:.24s}.bars rect:nth-child(4){animation-delay:.36s}
-@keyframes grow{from{transform:scaleY(.12)}60%,to{transform:none}}
-.orbit{transform-origin:200px 200px;animation:spin 18s linear infinite}
-.orbit.back{animation-duration:28s;animation-direction:reverse}
-@keyframes spin{to{transform:rotate(360deg)}}
-
-/* Statement */
-.statement{position:relative;background:var(--ink);color:var(--white);padding:clamp(110px,18vw,240px) var(--pad)}
-.statement h2{font-size:clamp(2.7rem,8.6vw,8.2rem);max-width:12ch}
-.statement h2 span{opacity:var(--o,1)}
-.statement p{font-size:1.25rem;max-width:44ch;margin-top:44px}
-
-/* Services */
-.services{position:relative;background:var(--white);padding:clamp(80px,11vw,150px) var(--pad)}
-.services>h2{font-size:clamp(2.1rem,5vw,4.4rem);margin-bottom:clamp(40px,6vw,80px)}
-.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:48px}
-.cols h3{font-size:1.9rem;padding-bottom:20px;border-bottom:3px solid var(--ink)}
-.cols ul{list-style:none;padding:0}
-.cols li{padding:14px 0;border-bottom:1px solid #d3d6de;font-size:1.1rem}
-
-/* Moving strip */
-.strip{background:var(--yellow);padding:34px 0;overflow:hidden}
-.track{display:flex;width:max-content;animation:slide 34s linear infinite}
-.strip:hover .track{animation-play-state:paused}
-.track p{font:700 clamp(2rem,5vw,4.2rem)/1.1 var(--display);letter-spacing:-.035em;white-space:nowrap}
-.track span{padding-right:1.4em}
-@keyframes slide{to{transform:translateX(-50%)}}
-
-/* Closing */
-.close{padding:clamp(90px,14vw,190px) var(--pad)}
-.close h2{font-size:clamp(3rem,11vw,10.5rem);max-width:9ch;margin-bottom:32px}
-.close p{font-size:1.2rem;max-width:42ch;margin-bottom:32px}
-.btn{display:inline-block;background:var(--ink);color:var(--white);font-weight:600;text-decoration:none;padding:18px 32px;border-radius:99px;margin:0 10px 12px 0;transition:background .25s}
-.btn:hover{background:var(--blue)}
-.btn.line{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
-.btn.line:hover{background:var(--ink);color:var(--white)}
-footer{background:var(--ink);color:var(--white);padding:52px var(--pad);display:flex;flex-wrap:wrap;justify-content:space-between;gap:28px}
-footer a:not(.logo){display:block;padding:4px 0;overflow-wrap:anywhere}
-
-@media(max-width:760px){
-  header{padding-block:12px}
-  .logo{font-size:1.05rem}
-  nav{gap:14px;font-size:.92rem}
-  nav .start{padding:8px 14px}
-  nav .extra{display:none}
-  .panel{grid-template-columns:1fr;align-content:center;padding-top:84px}
-  .panel svg{max-height:34svh;order:-1}
-}
-@media(max-height:560px){.panel{position:relative}}
-@media(prefers-reduced-motion:reduce){
-  *,*::before,*::after{animation:none!important;transition:none!important}
-  .track{width:auto}.track p{white-space:normal;padding:0 var(--pad)}.track p+p{display:none}
-}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Good Shot Media — Marketing Consultancy &amp; Growth Partner, Mumbai</title>
+  <meta name="description" content="Good Shot Media is a Mumbai-based marketing consultancy and growth partner for founders, B2B &amp; tech companies and ambitious businesses. Strategy first. Customers over followers.">
+  <meta name="theme-color" content="#0F2138">
+  <link rel="canonical" href="https://goodshotmedia.in/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Good Shot Media — Your Brand. Our Shot.">
+  <meta property="og:description" content="A Mumbai-based marketing consultancy and growth partner. Followers are nice. Customers are better.">
+  <meta property="og:url" content="https://goodshotmedia.in/">
+  <meta property="og:image" content="https://goodshotmedia.in/logo.png">
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="stylesheet" href="gsm.css">
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
 
-<header id="top">
-  <a class="logo" href="index.html">Good Shot Media</a>
-  <nav aria-label="Main">
-    <a href="services.html">Services</a>
-    <a href="about.html">About</a>
-    <a class="extra" href="contact.html">Contact</a>
-    <a class="start" href="https://wa.me/919702390894">WhatsApp</a>
-  </nav>
-</header>
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Good Shot Media — Home"><img src="logo.png" alt="Good Shot Media" width="156" height="52"></a>
+    <nav class="links" id="links" aria-label="Primary">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a class="btn" data-wa href="https://wa.me/919702390894">Book a Discovery Call</a>
+    </nav>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="links">Menu</button>
+  </header>
 
-<main>
-<section class="hero" id="hero">
-  <!-- When you have a showreel, replace the canvas line with:
-       <video src="showreel.mp4" autoplay muted loop playsinline></video> -->
-  <canvas id="lights" aria-hidden="true"></canvas>
-  <h1><span><b>We point your</b></span> <span><b>marketing at</b></span> <span><b>real customers.</b></span></h1>
-</section>
+  <main id="main">
 
-<div>
-  <section class="panel p1">
-    <div>
-      <h2>Good product, but no clear way to market?</h2>
-      <p>We work out who to sell to, what to say and where to say it, then build the launch around that.</p>
-      <a href="services.html#gtm">Go-to-market and growth strategy</a>
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <p class="hero-kicker">Marketing Consultancy &amp; Growth Partner</p>
+      <h1>
+        <span class="line"><span>Your Brand.</span></span>
+        <span class="line line-2"><span><em>Our Shot.</em></span></span>
+        <svg class="burst" viewBox="0 0 100 120" aria-hidden="true"><path pathLength="1" d="M8 48V8"/><path pathLength="1" d="M39 59L62 29"/><path pathLength="1" d="M54 80L91 65"/><path pathLength="1" d="M57 104L80 111"/></svg>
+      </h1>
+      <div class="hero-foot">
+        <p>We help founders, B2B &amp; tech companies and ambitious businesses turn marketing into a growth engine: sharp positioning, clear strategy, and execution that brings in <strong>customers</strong>, not just applause.</p>
+        <div class="actions">
+          <a class="btn" data-wa href="https://wa.me/919702390894">Book a Discovery Call</a>
+          <a class="btn btn-line" href="services.html">What we do</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPARISON -->
+    <section class="sec paper">
+      <div class="intro">
+        <p class="kicker">Why we're different</p>
+        <h2>Not another agency. A <em>growth partner.</em></h2>
+        <p class="lead">Most agencies sell output: posts, ads, reels. We start one step earlier, with the business problem. Then we build the marketing that solves it.</p>
+      </div>
+      <div class="versus">
+        <div class="v-head"><p>The usual agency</p><p>Good Shot Media</p></div>
+        <div class="v-row watch"><p class="old"><span>Starts with a content calendar</span></p><p class="new">Starts with your business goal and who buys from you</p></div>
+        <div class="v-row watch"><p class="old"><span>Reports likes, reach and impressions</span></p><p class="new">Tracks leads, sales conversations and cost to acquire</p></div>
+        <div class="v-row watch"><p class="old"><span>Same playbook for every client</span></p><p class="new">Positioning built for your market, buyer and stage</p></div>
+        <div class="v-row watch"><p class="old"><span>Content, ads and creators run in silos</span></p><p class="new">One connected system: strategy, content, performance</p></div>
+        <div class="v-row watch"><p class="old"><span>Your account handed to a junior team</span></p><p class="new">Founders in the room, thinking alongside you</p></div>
+      </div>
+    </section>
+
+    <!-- PHILOSOPHY -->
+    <section class="sec orange">
+      <p class="kicker">Our philosophy</p>
+      <h2 class="belief"><span>Followers are nice.</span> <em>Customers are better.</em></h2>
+      <div class="belief-foot">
+        <p class="belief-line">We build marketing that moves your business, not just your follower count.</p>
+        <dl>
+          <div><dt>Clarity before content</dt><dd>If the message isn't sharp, more posting won't fix it. Positioning comes first.</dd></div>
+          <div><dt>Systems over stunts</dt><dd>One viral moment is luck. A repeatable growth system is strategy.</dd></div>
+          <div><dt>Revenue is the scoreboard</dt><dd>We measure what your finance team cares about, not what looks good in a deck.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- CAPABILITIES -->
+    <section class="sec">
+      <div class="intro">
+        <p class="kicker">Capabilities</p>
+        <h2>What we help brands <em>build.</em></h2>
+        <p class="lead">Five connected capabilities, put together around your goal. Take what you need now and add the rest as you grow.</p>
+      </div>
+      <div class="caps">
+        <a href="services.html#gtm"><h3>Go-To-Market &amp; Growth Strategy</h3><p>Who to sell to, what to say, which channels to use, in what order.</p></a>
+        <a href="services.html#positioning"><h3>B2B &amp; Tech Positioning</h3><p>Turning complex products into a story buyers get in seconds.</p></a>
+        <a href="services.html#content"><h3>Content, Social &amp; Founder Branding</h3><p>A voice and presence that builds trust before the first sales call.</p></a>
+        <a href="services.html#performance"><h3>Performance Marketing</h3><p>Paid campaigns built around qualified demand, not vanity reach.</p></a>
+        <a href="services.html#influencer"><h3>Influencer Partnerships</h3><p>Creators chosen for audience fit and credibility, not just follower count.</p></a>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="sec paper process">
+      <div class="intro">
+        <p class="kicker">How we work</p>
+        <h2>Four moves. <em>One direction.</em></h2>
+        <p class="lead">A simple, transparent way of working, so you always know what we're doing, why, and what it's meant to deliver.</p>
+      </div>
+      <ol class="stairs watch">
+        <li><span>1</span><h3>Diagnose</h3><p>We dig into your business, buyers, numbers and competitors to find where growth is really stuck.</p></li>
+        <li><span>2</span><h3>Position</h3><p>We sharpen what you stand for and why it matters, so every channel says the same strong thing.</p></li>
+        <li><span>3</span><h3>Launch</h3><p>We roll out the plan across content, paid, partnerships and founder presence, in the right order.</p></li>
+        <li><span>4</span><h3>Compound</h3><p>We measure, learn and double down on what works, so results build on each other over time.</p></li>
+      </ol>
+    </section>
+
+    <!-- WHO WE WORK WITH -->
+    <section class="sec navy who">
+      <div class="who-left">
+        <p class="kicker">Who we partner with</p>
+        <h2>Built for brands with <em>ambition.</em></h2>
+        <p class="lead">We work best with teams who see marketing as an investment in growth, not a box to tick.</p>
+        <!-- Add a photo named founders.jpg and it appears here. Until then this space closes up. -->
+        <figure><img src="founders.jpg" alt="Siddharth Sharma and Shivam Sharma, co-founders of Good Shot Media" onerror="this.parentElement.remove()"></figure>
+      </div>
+      <div class="who-list">
+        <article><h3>Ambitious founders</h3><p>You've built something real and you're ready for the market to know it. We help you sharpen the story, build your presence and turn attention into pipeline.</p></article>
+        <article><h3>B2B &amp; tech companies</h3><p>Long sales cycles, technical products, several decision-makers. We translate what you do into positioning and campaigns that buyers trust.</p></article>
+        <article><h3>Growing businesses</h3><p>You're past the start-up stage and ready to scale with intent. We give you the strategy and the system to grow without guessing.</p></article>
+      </div>
+    </section>
+
+    <!-- PROOF -->
+    <section class="sec proof">
+      <div>
+        <p class="kicker">Selected work: case studies in progress</p>
+        <h2>Real results, <em>told properly.</em></h2>
+        <p>We'd rather show you real numbers than borrow logos. We're writing up our first detailed case studies with the brands we work with now, and we'll publish them here as they're ready.</p>
+        <p>Until then, ask us on a discovery call. We'll walk you through relevant work and how we'd approach yours.</p>
+        <a class="btn btn-navy" data-wa="Hi Good Shot Media! I'd like to see some of your relevant work and discuss a project." href="https://wa.me/919702390894">Ask to see our work</a>
+      </div>
+      <div class="measures">
+        <h3>What our case studies will measure</h3>
+        <dl>
+          <div><dt>Qualified leads</dt><dd>People who could actually buy</dd></div>
+          <div><dt>Cost to acquire</dt><dd>What each customer really costs</dd></div>
+          <div><dt>Sales conversations</dt><dd>Pipeline, not page views</dd></div>
+          <div><dt>Brand trust</dt><dd>Reputation that shortens the sale</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="sec navy cta" id="cta">
+      <p class="kicker">Let's talk growth</p>
+      <h2>Ready to take <em>the shot?</em></h2>
+      <div class="cta-foot">
+        <p class="lead">Tell us where you are and where you want to be. A discovery call is free, focused and comes with no obligation.</p>
+        <div class="actions">
+          <a class="btn" data-wa href="https://wa.me/919702390894">Book a Discovery Call</a>
+          <a class="btn btn-line" href="contact.html">Send a brief</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot" id="foot">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img src="logo.png" alt="Good Shot Media" width="180" height="60" loading="lazy">
+        <p>A Mumbai-based marketing consultancy and growth partner for founders, B2B &amp; tech companies and ambitious businesses.</p>
+      </div>
+      <div><h2>Explore</h2><ul>
+        <li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li>
+      </ul></div>
+      <div><h2>Talk to us</h2><ul>
+        <li><a data-wa href="https://wa.me/919702390894">WhatsApp</a></li>
+        <li><a href="tel:+919702390894">+91 97023 90894</a></li>
+        <li><a href="mailto:goodshotmedia.in@gmail.com">goodshotmedia.in@gmail.com</a></li>
+        <!-- Add your handle, then remove the comment marks:
+        <li><a href="https://www.instagram.com/YOUR_HANDLE/" target="_blank" rel="noopener">Instagram</a></li> -->
+      </ul></div>
+      <div><h2>Studio</h2><ul><li>Mumbai, Maharashtra</li><li>Working with brands across India</li></ul></div>
     </div>
-    <svg viewBox="0 0 400 400" aria-hidden="true"><circle class="ring" cx="200" cy="200" r="170" fill="none" stroke="#12131a" stroke-width="26"/><circle class="ring" cx="200" cy="200" r="112" fill="none" stroke="#12131a" stroke-width="26"/><circle class="ring" cx="200" cy="200" r="54" fill="#ff6b4a"/></svg>
-  </section>
-
-  <section class="panel p2">
-    <div>
-      <h2>Sounding like everyone else in your category?</h2>
-      <p>We find what sets you apart and put it in words your buyers understand the first time.</p>
-      <a href="services.html#positioning">B2B and tech positioning</a>
+    <div class="foot-end">
+      <p>© <span data-year>2026</span> Good Shot Media. All rights reserved.</p>
+      <p>Your Brand. <em>Our Shot.</em></p>
     </div>
-    <svg viewBox="0 0 400 400" aria-hidden="true"><defs><pattern id="dots" width="40" height="40" patternUnits="userSpaceOnUse"><circle cx="20" cy="20" r="9" fill="#aab0c0"/></pattern></defs><rect width="400" height="400" fill="url(#dots)"/><circle class="stand" cx="220" cy="180" r="92" fill="#2447f0"/></svg>
-  </section>
+  </footer>
 
-  <section class="panel p3">
-    <div>
-      <h2>Buyers trust people. Do they know you?</h2>
-      <p>We turn what you know into content that builds trust before the first sales call.</p>
-      <a href="services.html">Content, social and founder branding</a>
-    </div>
-    <svg viewBox="0 0 400 400" aria-hidden="true"><g class="voice" fill="#ffc414"><rect x="10" y="140" width="28" height="120" rx="14"/><rect x="54" y="90" width="28" height="220" rx="14"/><rect x="98" y="40" width="28" height="320" rx="14"/><rect x="142" y="110" width="28" height="180" rx="14"/><rect x="186" y="20" width="28" height="360" rx="14"/><rect x="230" y="80" width="28" height="240" rx="14"/><rect x="274" y="50" width="28" height="300" rx="14"/><rect x="318" y="120" width="28" height="160" rx="14"/><rect x="362" y="150" width="28" height="100" rx="14"/></g></svg>
-  </section>
-
-  <section class="panel p4">
-    <div>
-      <h2>Spending on ads and unsure what comes back?</h2>
-      <p>We run campaigns against lead quality and cost, so you can see what your money is doing.</p>
-      <a href="services.html">Performance marketing</a>
-    </div>
-    <svg viewBox="0 0 400 400" aria-hidden="true"><g class="bars"><rect x="10" y="280" width="80" height="110" fill="#12131a"/><rect x="110" y="205" width="80" height="185" fill="#12131a"/><rect x="210" y="120" width="80" height="270" fill="#12131a"/><rect x="310" y="20" width="80" height="370" fill="#ff6b4a"/></g></svg>
-  </section>
-
-  <section class="panel p5">
-    <div>
-      <h2>Your customers already listen to someone.</h2>
-      <p>We match you with creators who suit your audience, and plan the work around your goal.</p>
-      <a href="services.html">Influencer partnerships</a>
-    </div>
-    <svg viewBox="0 0 400 400" aria-hidden="true"><g fill="none" stroke="#12131a" stroke-width="3"><circle cx="200" cy="200" r="105"/><circle cx="200" cy="200" r="170"/></g><circle cx="200" cy="200" r="54" fill="#12131a"/><g class="orbit"><circle cx="200" cy="95" r="24" fill="#fff"/><circle cx="291" cy="252" r="16" fill="#ffc414"/></g><g class="orbit back"><circle cx="200" cy="30" r="20" fill="#ffc414"/><circle cx="53" cy="285" r="27" fill="#fff"/><circle cx="347" cy="285" r="15" fill="#12131a"/></g></svg>
-  </section>
-</div>
-
-<section class="statement">
-  <h2 id="statement">Applause is nice. Customers pay the bills.</h2>
-  <p>So we start with your business goal, keep our founders involved, and judge the work by the leads it brings in.</p>
-</section>
-
-<section class="services">
-  <h2>What we can do for you</h2>
-  <div class="cols">
-    <div><h3>Find your place</h3><ul><li>Go-to-market planning</li><li>Growth strategy</li><li>B2B and tech positioning</li></ul></div>
-    <div><h3>Get known</h3><ul><li>Content</li><li>Social media</li><li>Founder branding</li></ul></div>
-    <div><h3>Bring customers in</h3><ul><li>Performance marketing</li><li>Influencer partnerships</li></ul></div>
-  </div>
-</section>
-
-<section class="strip" aria-label="Who we work with">
-  <div class="track">
-    <p><span>Ambitious founders</span><span>B2B and tech companies</span><span>Growing businesses</span></p>
-    <p aria-hidden="true"><span>Ambitious founders</span><span>B2B and tech companies</span><span>Growing businesses</span></p>
-  </div>
-</section>
-
-<section class="close">
-  <h2>Take the shot.</h2>
-  <p>Tell us what you're trying to grow. The first call is free, with no obligation.</p>
-  <a class="btn" href="https://wa.me/919702390894">Chat on WhatsApp</a>
-  <a class="btn line" href="contact.html">Send a brief</a>
-</section>
-</main>
-
-<footer>
-  <div><a class="logo" href="index.html">Good Shot Media</a><p>Mumbai, working with brands across India</p></div>
-  <div><a href="tel:+919702390894">+91 97023 90894</a><a href="mailto:goodshotmedia.in@gmail.com">goodshotmedia.in@gmail.com</a></div>
-  <p>© 2026 Good Shot Media</p>
-</footer>
-
-<script>
-(() => {
-  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const hero = document.getElementById('hero');
-
-  // Header turns white after the hero
-  const head = document.getElementById('top');
-  const setHead = () => head.classList.toggle('solid', scrollY > hero.offsetHeight - 80);
-
-  // Statement lights up word by word
-  const line = document.getElementById('statement');
-  const words = line.textContent.split(' ').map(t => {
-    const s = document.createElement('span'); s.textContent = t; return s;
-  });
-  line.textContent = '';
-  words.forEach((s, i) => line.append(i ? ' ' : '', s));
-  const setWords = () => {
-    if (still) return;
-    const r = line.getBoundingClientRect();
-    const p = (innerHeight * .85 - r.top) / (innerHeight * .6);
-    words.forEach((s, i) => s.style.setProperty('--o', Math.min(1, Math.max(.2, p * words.length - i))));
-  };
-  const onScroll = () => { setHead(); setWords(); };
-  addEventListener('scroll', onScroll, { passive: true });
-  onScroll();
-
-  // City lights
-  const canvas = document.getElementById('lights');
-  if (!canvas) return;
-  const ctx = canvas.getContext('2d');
-  const colours = ['255,196,20', '255,107,74', '255,236,190', '70,105,255'];
-  let w, h, visible = true, mouse = null;
-  const lights = Array.from({ length: 75 }, () => ({
-    x: Math.random(), y: Math.random() * .85, s: .4 + Math.random(),
-    v: (Math.random() < .5 ? -1 : 1) * (.00015 + Math.random() * .0004),
-    c: colours[Math.floor(Math.random() * colours.length)], t: Math.random() * 6.28
-  }));
-
-  function size() {
-    const d = Math.min(devicePixelRatio || 1, 2);
-    w = canvas.clientWidth; h = canvas.clientHeight;
-    canvas.width = w * d; canvas.height = h * d;
-    ctx.setTransform(d, 0, 0, d, 0, 0);
-    if (still) draw(0);
-  }
-  function draw(time) {
-    ctx.clearRect(0, 0, w, h);
-    ctx.globalCompositeOperation = 'lighter';
-    for (const l of lights) {
-      if (!still) l.x = (l.x + l.v + 1.2) % 1.2;
-      const x = (l.x - .1) * w, y = l.y * h;
-      let blur = .55 + .45 * Math.sin(time / 2600 + l.t);
-      if (mouse) blur *= Math.min(1, Math.hypot(x - mouse.x, y - mouse.y) / 280);
-      const r = (5 + blur * Math.min(w, h) * .075) * l.s;
-      const a = .8 - blur * .62;
-      ctx.beginPath(); ctx.arc(x, y, r, 0, 6.283);
-      ctx.fillStyle = `rgba(${l.c},${a})`; ctx.fill();
-      ctx.lineWidth = 1.5; ctx.strokeStyle = `rgba(${l.c},${a * .7})`; ctx.stroke();
-    }
-  }
-  function loop(time) { if (visible) draw(time); requestAnimationFrame(loop); }
-  size();
-  addEventListener('resize', size);
-  hero.addEventListener('pointermove', e => {
-    const r = hero.getBoundingClientRect();
-    mouse = { x: e.clientX - r.left, y: e.clientY - r.top };
-  });
-  hero.addEventListener('pointerleave', () => mouse = null);
-  if (!still) {
-    new IntersectionObserver(([e]) => visible = e.isIntersecting).observe(hero);
-    requestAnimationFrame(loop);
-  }
-})();
-</script>
+  <a class="wa" data-wa href="https://wa.me/919702390894">Chat on WhatsApp</a>
+  <script src="gsm.js" defer></script>
 </body>
 </html>
