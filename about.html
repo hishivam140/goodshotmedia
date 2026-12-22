@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About — Good Shot Media | Marketing Consultancy, Mumbai</title>
+<meta name="description" content="Good Shot Media started with a question: why does an industry built on trust struggle to practise it? Meet Siddharth and Shivam Sharma, and see when we say no, and when we say yes.">
+<meta name="theme-color" content="#0F2138">
+<link rel="canonical" href="https://goodshotmedia.in/about.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="About Good Shot Media">
+<meta property="og:description" content="We aren't here to sell marketing. We're here to make growth mean something.">
+<meta property="og:url" content="https://goodshotmedia.in/about.html">
+<meta property="og:image" content="https://goodshotmedia.in/logo.png">
+<link rel="icon" type="image/png" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add("js");</script>
+<style>
+:root {
+  --navy: #0F2138; --orange: #F07836; --paper: #F3EBDD; --white: #FFFFFF; --text: #17212B;
+  --navy-line: #35455B; --navy-pale: #C9D0DA; --navy-soft: #4A566A; --paper-deep: #E2D5BF; --orange-light: #F58F56;
+  --sans: "Bricolage Grotesque", sans-serif; --serif: "Instrument Serif", serif;
+  --pad: clamp(20px, 4.4vw, 72px); --head: 84px; --ease: cubic-bezier(.2, .8, .2, 1);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; font: 400 1.0625rem/1.5 var(--sans); color: var(--text); background: var(--navy); overflow-x: clip; -webkit-font-smoothing: antialiased; }
+h1, h2, h3, p, ul, ol { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+a { color: inherit; }
+button { font: inherit; color: inherit; }
+canvas { display: block; }
+h1, h2, h3 { font-weight: 700; line-height: 1; letter-spacing: -.04em; }
+em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spacing: -.02em; }
+:focus-visible { outline: 3px solid var(--orange); outline-offset: 4px; }
+.skip { position: absolute; left: 16px; top: -100px; z-index: 90; background: var(--white); color: var(--navy); padding: 12px 20px; }
+.skip:focus { top: 16px; }
+.btn { display: inline-block; padding: 17px 26px; border-radius: 4px; background: var(--orange); color: var(--navy); font-weight: 600; line-height: 1.2; text-decoration: none; white-space: nowrap; transition: background .25s, color .25s; }
+.btn:hover { background: var(--white); }
+
+/* Header: takes the colour of the section beneath it */
+.top { position: fixed; inset: 0 0 auto; z-index: 50; height: var(--head); padding: 0 var(--pad); display: flex; align-items: center; justify-content: space-between; color: var(--white); transition: color .3s, background .3s; }
+.top[data-tone="paper"] { color: var(--navy); background: var(--paper); }
+.top[data-tone="white"] { color: var(--navy); background: var(--white); }
+.top[data-tone="navy"] { background: var(--navy); }
+.top[data-tone="shot"] { color: var(--navy); }
+.top[data-tone="orange"] { color: var(--navy); background: var(--orange); }
+.brand { display: block; position: relative; z-index: 2; }
+.brand svg { display: block; height: 48px; width: auto; }
+.brand .rays { fill: var(--orange); transition: fill .3s; }
+.top[data-tone="shot"] .rays, .top[data-tone="orange"] .rays, .open .top .rays { fill: var(--white); }
+.links { display: flex; align-items: center; gap: clamp(20px, 2.6vw, 40px); }
+.links a:not(.btn) { padding: 10px 0; font-weight: 500; text-decoration: none; background: linear-gradient(currentColor, currentColor) 0 100% / 0 2px no-repeat; transition: background-size .35s var(--ease); }
+.links a:not(.btn):hover { background-size: 100% 2px; }
+.links .btn { padding: 13px 20px; }
+.top[data-tone="shot"] .btn, .top[data-tone="orange"] .btn { background: var(--navy); color: var(--white); }
+.menu { display: none; position: relative; z-index: 2; padding: 12px 0 12px 16px; border: 0; background: none; font-weight: 600; cursor: pointer; }
+
+.links a[aria-current] { background-size: 100% 2px !important; }
+
+/* 1. The question */
+.ask { height: 460svh; }
+.stage { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; background: var(--navy); color: var(--white); }
+.stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.say { position: absolute; inset: 0; padding: var(--head) var(--pad) 0; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; pointer-events: none; }
+.say h1, .say h2 { font-size: min(7.6vw, 19svh); line-height: .95; max-width: 7.6em; }
+.say h1 em { display: block; color: var(--orange); font-size: 1.1em; }
+.say p { margin-top: clamp(16px, 3.4svh, 34px); font-size: clamp(1.15rem, 1.75vw, 1.7rem); line-height: 1.35; max-width: 27ch; text-wrap: balance; }
+.mean { color: var(--navy); clip-path: circle(0 at 50% 50%); }
+.mean h2 { max-width: none; font-size: min(7.4vw, 14.5svh); }
+.mean h2 span { display: block; font-size: .56em; font-weight: 600; letter-spacing: -.03em; margin-bottom: .45em; }
+.mean h2 em { display: block; font-size: 1.62em; line-height: .84; }
+.js .hello h1, .js .hello p { animation: up .9s var(--ease) both; }
+.js .hello p { animation-delay: .25s; }
+@keyframes up { from { opacity: 0; transform: translateY(40px); } }
+
+/* 2. Two founders */
+.two { position: relative; background: var(--paper); color: var(--navy); height: max(100svh, 540px); overflow: hidden; }
+.two canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.two-in { position: relative; padding: calc(var(--head) + 2.5svh) var(--pad) 0; display: grid; grid-template-columns: 1.5fr 1fr; gap: 20px clamp(32px, 6vw, 100px); align-items: end; pointer-events: none; }
+.two h2 { font-size: min(6.6vw, 14svh); line-height: .95; }
+.two h2 em { display: block; font-size: 1.1em; }
+.two-in p { font-size: clamp(1.05rem, 1.4vw, 1.35rem); line-height: 1.4; max-width: 34ch; padding-bottom: .5em; text-wrap: pretty; }
+.names { position: absolute; inset: auto 0 0; background: var(--navy); color: var(--white); display: grid; grid-template-columns: 1fr 1fr; text-align: center; padding: clamp(12px, 2.4svh, 24px) 2%; }
+.names h3 { font-size: clamp(1.15rem, 2.3vw, 2.2rem); letter-spacing: -.03em; }
+.names p { margin-top: 4px; color: var(--navy-pale); line-height: 1.3; }
+
+/* 3. Every no turns into a yes */
+.no { height: 430svh; background: var(--navy); color: var(--white); }
+.no-in { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; padding: calc(var(--head) + 1.5svh) var(--pad) 5svh; display: flex; flex-direction: column; justify-content: space-between; gap: 12px; }
+.no-in canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.no-in > p { font-size: clamp(1.05rem, 1.4vw, 1.35rem); }
+.no h2 { font-size: min(7vw, 13.5svh); margin-top: .12em; }
+.flip, .no li { display: inline-grid; align-items: baseline; perspective: 900px; }
+.flip > span, .no li > span { grid-area: 1 / 1; transform-origin: 50% 50%; backface-visibility: hidden; transition: transform .32s ease-in, opacity .01s .32s; }
+.flip > .b, .no li > .b { transform: rotateX(-90deg); opacity: 0; transition: transform .3s ease-in, opacity .01s .3s; }
+.yes > .a { transform: rotateX(90deg); opacity: 0; }
+.yes > .b { transform: none !important; opacity: 1 !important; transition: transform .5s .28s cubic-bezier(.2, 1.7, .4, 1) !important; }
+.flip em { color: var(--orange); font-size: 1.12em; }
+.no ul { display: grid; justify-items: start; }
+.no li { font-size: min(4.3vw, 8.2svh); font-weight: 600; line-height: 1.08; letter-spacing: -.035em; padding: .12em 0; }
+.no li em { display: block; text-wrap: balance; color: var(--orange); font-size: 1.12em; line-height: .96; }
+
+/* 4. Mumbai */
+.city { position: relative; background: var(--white); color: var(--navy); height: max(86svh, 480px); overflow: hidden; }
+.city canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.city h2 { position: relative; padding: calc(var(--head) + 2svh) var(--pad) 0; font-size: min(5.7vw, 13svh); line-height: .95; }
+.city h2 em { font-size: 1.1em; }
+
+/* 5. The empty place */
+.join { position: relative; background: var(--orange); color: var(--navy); height: max(100svh, 540px); overflow: hidden; }
+.join canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.join-in { position: relative; padding: calc(var(--head) + 2.5svh) var(--pad) 0; pointer-events: none; }
+.join-in a { pointer-events: auto; }
+.join h2 { font-size: min(7.4vw, 16svh); line-height: .95; }
+.join h2 em { font-size: 1.1em; }
+.join .row { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 28px; margin-top: clamp(16px, 3svh, 32px); }
+.join .row p { font-size: clamp(1.1rem, 1.4vw, 1.35rem); }
+.join .btn { background: var(--navy); color: var(--white); }
+.join .btn:hover { background: var(--white); color: var(--navy); }
+.foot { position: relative; background: var(--paper); color: var(--navy); padding: clamp(36px, 4vw, 60px) var(--pad); display: grid; grid-template-columns: 1fr auto auto; gap: 32px clamp(40px, 7vw, 120px); }
+.foot a { display: block; width: fit-content; padding: 5px 0; text-decoration: none; overflow-wrap: anywhere; }
+.foot a:hover { text-decoration: underline; text-decoration-color: var(--orange); text-decoration-thickness: 2px; text-underline-offset: 5px; }
+.foot-name { display: flex; flex-direction: column; justify-content: space-between; gap: 28px; }
+.foot-name strong { font-size: clamp(1.6rem, 2.6vw, 2.5rem); line-height: 1; letter-spacing: -.035em; }
+.foot-name em { font-size: 1.1em; }
+
+
+@media (max-width: 860px) {
+  :root { --head: 72px; }
+  .brand svg { height: 42px; }
+  .menu { display: block; }
+  .links { position: fixed; inset: 0; height: 100vh; height: 100dvh; flex-direction: column; align-items: flex-start; justify-content: center; gap: 6px; padding: 0 var(--pad); background: var(--orange); color: var(--navy); visibility: hidden; clip-path: circle(0 at calc(100% - 44px) 36px); transition: clip-path .65s var(--ease), visibility 0s .65s; }
+  .open .links { visibility: visible; clip-path: circle(150vmax at calc(100% - 44px) 36px); transition: clip-path .8s var(--ease), visibility 0s; }
+  .open { overflow: hidden; }
+  .open .top { color: var(--navy); background: none; }
+  .links a:not(.btn) { font-size: 17vw; font-weight: 700; line-height: 1.02; letter-spacing: -.05em; padding: 0; }
+  .links .btn, .top[data-tone="shot"] .links .btn { margin-top: 28px; padding: 17px 26px; background: var(--navy); color: var(--white); }
+  .say { justify-content: flex-start; padding-top: calc(var(--head) + 3svh); }
+  .say h1, .say h2 { font-size: min(14.6vw, 11.5svh); }
+  .say p { font-size: min(5vw, 1.3rem); max-width: 25ch; }
+  .mean { justify-content: center; padding-top: var(--head); }
+  .mean h2 { font-size: min(14vw, 13svh); }
+  .two-in { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .two h2, .join h2 { font-size: min(12.6vw, 10svh); }
+  .city { height: 74svh; }
+  .city h2 { font-size: min(10.8vw, 9svh); }
+  .city h2 em { display: block; font-size: 1em; }
+  .join { height: max(80svh, 520px); }
+  .names { padding-inline: 8%; }
+  .no h2 { font-size: min(12.6vw, 10svh); }
+  .no li { font-size: min(8.4vw, 5.4svh); padding: .26em 0; }
+  .foot { grid-template-columns: auto minmax(0, 1fr); }
+  .foot-name { grid-column: 1 / -1; }
+}
+@media (min-width: 861px) {
+  .links .btn { overflow: hidden; max-width: 240px; transition: max-width .6s var(--ease), padding .6s var(--ease), margin .6s var(--ease), opacity .3s, background .25s, color .25s; }
+  .top:not(.past) .links .btn { visibility: hidden; opacity: 0; max-width: 0; padding-inline: 0; margin-left: calc(clamp(20px, 2.6vw, 40px) * -1); }
+}
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top" data-tone="clear">
+  <a class="brand" href="index.html" aria-label="Good Shot Media, home">
+    <svg viewBox="30 11 501 150" width="160" height="48" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M176.0 159.3C175.9 158.9 176.0 156.2 176.4 150.9C176.6 147.8 176.8 143.6 176.9 141.4C177.1 135.9 176.7 136.5 180.2 136.6L183.1 136.6L184.2 139.4C186.1 144.3 188.6 150.1 188.7 150.3C188.8 150.4 189.4 149.2 190.1 147.7C190.7 146.1 192.0 143.0 193.0 140.8L194.7 136.6L197.7 136.6L200.6 136.6L200.8 140.1C200.9 142.1 201.1 145.9 201.3 148.6C201.4 151.4 201.6 154.9 201.7 156.6L201.8 159.5L199.3 159.5C196.3 159.5 196.6 160.0 196.4 154.9C196.1 148.7 195.9 146.0 195.7 146.2C195.6 146.4 194.4 149.3 191.6 156.4L190.4 159.5L188.8 159.4L187.2 159.4L186.0 156.1C182.2 146.3 181.9 145.6 181.8 146.9C181.5 152.5 181.2 157.1 181.1 158.2L181.0 159.5L178.5 159.5C177.1 159.5 176.0 159.4 176.0 159.3ZM228.7 159.3C228.3 158.9 228.5 136.8 228.9 136.7C229.1 136.6 232.3 136.5 235.9 136.5L242.5 136.5L242.5 138.8L242.5 141.0L238.8 141.0C233.5 141.0 233.5 141.0 233.9 144.3L234.1 145.5L236.1 145.5C237.3 145.5 239.0 145.6 240.1 145.7L242.0 145.8L242.0 147.9C242.0 150.4 242.2 150.3 237.4 150.2L234.1 150.2L234.1 152.4C234.0 155.2 233.6 155.0 238.8 155.0L242.5 155.0L242.5 157.2L242.5 159.5L235.7 159.5C231.9 159.5 228.8 159.4 228.7 159.3ZM268.6 159.2C268.4 158.9 268.4 154.7 268.5 142.9L268.5 136.5L273.8 136.6C278.5 136.7 279.3 136.7 280.6 137.2C291.4 141.1 290.5 156.2 279.3 159.1C277.6 159.6 268.9 159.7 268.6 159.2ZM313.6 159.2C313.6 159.0 313.5 153.9 313.6 147.8L313.6 136.6L316.2 136.6L318.9 136.6L318.9 148.0L318.9 159.4L316.3 159.4C314.4 159.5 313.7 159.4 313.6 159.2ZM340.9 159.3C340.8 159.1 341.7 156.8 342.9 154.0C344.1 151.2 345.3 148.2 345.6 147.4C346.0 146.6 347.1 143.8 348.2 141.2L350.2 136.6L352.6 136.6L355.1 136.6L356.1 139.1C356.7 140.5 357.8 143.0 358.5 144.8C359.2 146.5 360.4 149.3 361.1 151.0C364.2 158.2 364.5 159.0 364.5 159.3C364.5 159.4 363.5 159.5 361.7 159.4L358.9 159.4L358.0 157.2L357.1 155.0L352.6 155.1L348.1 155.1L347.4 157.0C347.0 158.0 346.5 159.0 346.4 159.2C346.2 159.6 341.1 159.6 340.9 159.3ZM278.3 154.4C282.9 152.8 284.0 145.7 280.1 142.5C278.9 141.5 277.9 141.3 275.6 141.3L273.8 141.2L273.8 148.0L273.8 154.8L275.6 154.7C276.6 154.7 277.8 154.6 278.3 154.4ZM355.2 150.4C355.2 150.0 352.7 143.8 352.5 143.8C352.4 143.8 352.2 143.9 352.2 144.2C352.1 144.4 351.6 145.9 351.0 147.4C349.7 151.0 349.5 150.8 352.6 150.8C354.6 150.8 355.2 150.7 355.2 150.4ZM314.1 124.5C302.0 123.2 291.7 113.1 292.3 103.3L292.4 102.1L300.2 102.1L308.1 102.1L308.5 104.1C309.7 108.9 312.7 111.1 318.4 111.1C324.9 111.1 328.3 108.1 327.4 103.1C326.9 100.4 323.1 98.6 314.1 96.7C297.3 93.3 290.8 85.8 293.4 73.2C297.4 54.3 332.0 51.2 341.2 68.9C342.9 72.1 344.0 77.5 343.2 78.2C342.6 78.7 327.5 78.5 327.2 78.0C327.1 77.8 326.9 77.0 326.6 76.2C324.4 68.6 310.0 68.6 309.3 76.2C308.9 80.5 311.3 82.0 323.2 84.6C338.4 88.0 344.3 93.7 343.9 104.5C343.4 117.6 330.6 126.2 314.1 124.5ZM60.4 124.2C28.5 119.6 20.8 78.3 48.8 62.3C67.3 51.7 93.5 61.2 98.5 80.3C99.4 83.5 100.1 83.3 90.6 83.2L82.4 83.1L81.5 81.5C78.2 75.4 70.9 71.9 63.8 72.8C48.2 74.7 41.9 94.0 53.1 105.4C61.2 113.5 75.5 112.0 81.2 102.5C82.5 100.2 83.3 100.4 72.8 100.2L63.4 100.1L63.3 94.2C63.3 90.0 63.3 88.1 63.5 87.8C63.8 87.6 66.8 87.5 81.7 87.5L99.5 87.5L99.7 88.2C99.9 89.2 99.6 95.1 99.1 97.6C96.0 115.3 79.1 126.9 60.4 124.2ZM123.4 124.2C104.7 121.6 94.9 100.2 105.2 84.4C116.2 67.3 145.5 69.1 153.7 87.3C156.0 92.2 156.7 100.2 155.3 105.1C151.6 118.7 138.7 126.4 123.4 124.2ZM178.4 124.0C162.7 120.6 153.8 106.0 158.3 90.9C165.5 66.2 204.4 66.6 211.2 91.4C214.8 104.5 208.0 118.1 195.5 122.7C190.8 124.5 183.1 125.0 178.4 124.0ZM232.9 124.1C213.9 120.6 206.5 94.5 220.4 79.8C228.7 71.0 244.4 70.1 252.0 77.9C253.2 79.1 253.2 79.3 253.2 66.8C253.2 58.2 253.3 55.8 253.6 55.7C254.3 55.4 268.6 55.8 268.8 56.1C269.0 56.4 269.1 123.0 268.8 123.6C268.6 124.2 253.6 124.2 253.3 123.6C253.3 123.4 253.2 122.0 253.2 120.6C253.1 119.2 253.1 118.0 253.0 118.0C253.0 118.0 252.3 118.6 251.6 119.3C247.0 123.5 239.6 125.4 232.9 124.1ZM421.7 124.0C391.2 117.4 394.7 73.7 425.9 71.6C453.0 69.8 465.5 104.4 443.3 119.8C437.5 123.8 428.6 125.5 421.7 124.0ZM349.1 124.1C347.7 123.9 347.7 125.7 347.8 89.6L347.9 55.9L355.8 55.9L363.6 55.9L363.8 67.5L363.9 79.0L364.8 78.1C370.0 72.7 379.8 71.0 387.7 74.2C393.6 76.6 397.4 81.6 398.5 88.4C399.0 91.5 398.8 123.5 398.3 123.9C397.7 124.4 383.5 124.4 383.1 124.0C382.8 123.7 382.8 120.0 382.8 108.9C382.8 92.8 382.7 92.3 381.3 90.1C378.2 85.1 368.8 85.2 365.5 90.2C363.8 92.8 363.8 92.9 363.7 109.0C363.7 117.6 363.6 123.5 363.5 123.8C363.3 124.1 351.4 124.4 349.1 124.1ZM474.9 124.1C468.1 123.3 463.3 120.1 460.7 114.9C459.0 111.3 458.7 107.9 458.8 94.6L458.8 84.9L455.8 84.8C454.2 84.7 452.7 84.6 452.7 84.5C452.4 84.3 452.4 72.4 452.6 72.1C452.7 71.8 453.7 71.8 455.8 71.8L458.8 71.8L458.8 66.8C458.8 64.1 458.8 61.4 458.8 60.7C458.7 58.9 458.5 59.0 467.4 59.1L475.4 59.1L475.5 65.4L475.6 71.6L481.4 71.7C486.4 71.7 487.2 71.8 487.4 72.2C487.9 72.8 487.9 84.0 487.5 84.4C487.2 84.7 485.5 84.8 481.3 84.8L475.5 84.8L475.5 95.8C475.6 108.2 475.6 107.6 477.5 109.3C478.8 110.5 479.8 110.7 483.8 110.7C486.3 110.7 487.3 110.8 487.4 111.1C487.9 111.8 487.8 123.3 487.3 123.8C486.9 124.2 477.9 124.4 474.9 124.1ZM245.7 110.3C257.2 105.7 255.5 88.0 243.5 86.2C231.7 84.4 224.7 98.9 233.2 107.6C236.1 110.6 241.8 111.8 245.7 110.3ZM133.2 109.7C137.3 107.7 139.8 103.4 139.8 98.4C139.8 83.7 120.0 82.0 117.6 96.5C116.0 106.0 125.1 113.7 133.2 109.7ZM189.2 109.7C197.9 105.4 198.2 92.4 189.6 87.6L187.9 86.6L184.8 86.6L181.6 86.6L179.8 87.6C172.9 91.1 171.3 100.6 176.4 106.9C179.3 110.6 185.0 111.8 189.2 109.7ZM423.8 108.6C426.6 107.1 438.1 100.1 438.7 99.5C440.0 98.2 439.3 96.8 436.5 95.2C435.5 94.6 433.9 93.6 433.1 93.1C422.2 86.1 420.0 85.4 419.4 88.8C418.9 91.2 419.4 107.9 419.9 108.5C421.0 109.7 421.7 109.7 423.8 108.6Z"/><path class="rays" fill-rule="evenodd" d="M40.9 150.8C38.7 149.9 38.3 146.9 40.0 145.4L40.8 144.8L96.4 144.8C157.7 144.8 153.0 144.6 153.9 146.3C154.7 147.9 154.0 149.9 152.3 150.7C151.4 151.0 41.8 151.1 40.9 150.8ZM385.8 150.6C384.2 149.9 383.6 147.8 384.4 146.2C385.2 144.6 380.9 144.8 440.0 144.8L493.7 144.8L494.5 145.4C496.1 146.7 495.9 149.4 494.2 150.5C493.4 151.1 387.1 151.2 385.8 150.6ZM512.8 94.5C502.0 91.3 497.6 89.9 496.8 89.3C493.6 86.9 494.8 81.8 498.7 80.8C500.1 80.4 500.3 80.4 508.9 82.9C512.9 84.0 516.7 85.1 517.2 85.2C521.5 86.4 522.2 92.2 518.4 94.4C516.8 95.3 515.7 95.3 512.8 94.5ZM496.5 72.9C493.6 72.0 492.4 68.3 494.2 65.6C495.1 64.1 494.8 64.3 506.9 59.6C509.2 58.7 512.5 57.4 514.1 56.8C515.8 56.2 518.4 55.2 519.9 54.6C524.6 52.7 527.1 53.3 528.6 56.7C530.1 60.1 528.5 62.2 522.7 64.4C511.7 68.6 507.0 70.3 503.8 71.6C499.9 73.1 498.1 73.5 496.5 72.9ZM485.9 58.5C481.8 57.0 481.4 53.4 484.8 48.8C486.8 46.1 491.7 39.5 495.7 34.2C497.0 32.4 498.5 30.4 498.9 29.7C500.0 28.2 501.6 27.4 503.6 27.4C508.1 27.4 510.1 32.0 507.3 35.7C506.8 36.3 505.5 38.1 504.5 39.5C499.7 46.1 492.9 55.5 492.1 56.4C490.6 58.3 487.8 59.2 485.9 58.5ZM464.5 51.3C463.3 51.0 462.0 50.2 461.2 49.0C460.1 47.4 459.9 18.0 461.0 15.8C462.9 12.0 468.5 12.0 470.4 15.9L471.0 17.2L470.9 32.4C470.9 49.1 470.9 48.2 469.3 49.8C468.1 51.1 466.3 51.6 464.5 51.3Z"/></svg>
+  </a>
+  <nav class="links" id="links" aria-label="Primary">
+    <a href="services.html">Services</a>
+    <a href="about.html" aria-current="page">About</a>
+    <a href="contact.html">Contact</a>
+    <a class="btn" data-wa href="https://wa.me/919702390894">Book a Discovery Call</a>
+  </nav>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="links">Menu</button>
+</header>
+
+<main id="main">
+  <section class="ask" id="ask">
+    <div class="stage">
+      <canvas id="mark" aria-hidden="true"></canvas>
+      <div class="say hello"><h1>It started with <em>a question.</em></h1><p>Why does an industry built on trust so often struggle to practise it?</p></div>
+      <div class="say answer"><h2>Businesses deserved better.</h2><p>So instead of another agency, we built a different kind of partnership.</p></div>
+      <div class="say mean"><h2><span>We aren&rsquo;t here to sell marketing.</span><em>We&rsquo;re here to make growth mean something.</em></h2></div>
+    </div>
+  </section>
+
+  <section class="two" id="two" data-tone="paper">
+    <canvas id="pair" aria-hidden="true"></canvas>
+    <div class="two-in">
+      <h2>Two brothers. <em>One Good Shot.</em></h2>
+      <p>Two perspectives, one purpose. Siddharth and Shivam question the usual way, look for a better one, and bring creativity and direction to the same goal: real business growth.</p>
+    </div>
+    <div class="names"><div><h3>Siddharth Sharma</h3><p>Co-founder</p></div><div><h3>Shivam Sharma</h3><p>Co-founder</p></div></div>
+  </section>
+
+  <section class="no" id="no" data-tone="navy">
+    <div class="no-in">
+      <div><p>Not every project is the right project.</p><h2>We say <span class="flip"><span class="a">no</span><span class="b"><em>yes</em></span></span> when</h2></div>
+      <ul>
+        <li><span class="a"><span>You want results without the work.</span></span><span class="b"><em>You&rsquo;re ready to build with us.</em></span></li>
+        <li><span class="a"><span>Marketing has to fix everything.</span></span><span class="b"><em>You tell us the real problem.</em></span></li>
+        <li><span class="a"><span>Strategy means posting every day.</span></span><span class="b"><em>Strategy comes before the posting.</em></span></li>
+        <li><span class="a"><span>The plan is to copy a competitor.</span></span><span class="b"><em>You&rsquo;d rather experiment than copy.</em></span></li>
+        <li><span class="a"><span>It&rsquo;s just to tick a box.</span></span><span class="b"><em>You want growth that means something.</em></span></li>
+      </ul>
+      <canvas id="hit" aria-hidden="true"></canvas>
+    </div>
+  </section>
+
+  <section class="city" id="city" data-tone="white">
+    <canvas id="train" aria-hidden="true"></canvas>
+    <h2>Made in Mumbai. <em>Working across India.</em></h2>
+  </section>
+
+  <section class="join" id="join" data-tone="orange">
+    <canvas id="seat" aria-hidden="true"></canvas>
+    <div class="join-in">
+      <h2>There&rsquo;s a place <em>for you here.</em></h2>
+      <div class="row"><a class="btn" data-wa data-cheer href="https://wa.me/919702390894">Book a Discovery Call</a><p>Talk to a founder, not a sales team.</p></div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot-name"><strong>Your Brand. <em>Our Shot.</em></strong><p>© <span data-year>2026</span> Good Shot Media. Mumbai, working across India.</p></div>
+  <div><a href="services.html">Services</a><a href="about.html">About</a><a href="contact.html">Contact</a></div>
+  <div><a data-wa href="https://wa.me/919702390894">WhatsApp</a><a href="tel:+919702390894">+91 97023 90894</a><a href="mailto:goodshotmedia.in@gmail.com">goodshotmedia.in@gmail.com</a></div>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+  var WHATSAPP = "919702390894", MESSAGE = "Hi Good Shot Media! I'd like to book a discovery call.";
+  var root = document.documentElement;
+  var $ = function (s) { return document.querySelector(s); };
+  var all = function (s) { return Array.prototype.slice.call(document.querySelectorAll(s)); };
+  var clamp = function (n, a, b) { return Math.min(b === undefined ? 1 : b, Math.max(a || 0, n)); };
+  var part = function (p, a, b) { return clamp((p - a) / (b - a)); };
+  var smooth = function (t) { return t * t * (3 - 2 * t); };
+  var mix = function (a, b, t) { return a + (b - a) * t; };
+  var calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* ---------- Links and menu ---------- */
+  all("[data-wa]").forEach(function (a) {
+    a.href = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(MESSAGE);
+    a.target = "_blank"; a.rel = "noopener";
+  });
+  all("[data-year]").forEach(function (el) { el.textContent = new Date().getFullYear(); });
+  var menu = $(".menu");
+  function setMenu(open) {
+    root.classList.toggle("open", open);
+    menu.setAttribute("aria-expanded", String(open));
+    menu.textContent = open ? "Close" : "Menu";
+  }
+  menu.addEventListener("click", function () { setMenu(!root.classList.contains("open")); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && root.classList.contains("open")) { setMenu(false); menu.focus(); } });
+  matchMedia("(min-width: 861px)").addEventListener("change", function () { setMenu(false); });
+
+  /* ---------- People: drawn, never photographed ---------- */
+  var NAVY = "#0F2138", ORANGE = "#F07836", PAPER = "#F3EBDD", WHITE = "#FFFFFF";
+  var SKIN = ["#F0D6BA", "#E3B48E", "#C88A60", "#A3653E", "#D9A177"];
+  var COOL = [["#1D3554", "#425C7E"], ["#233F62", "#4B6688"], ["#192F4B", "#3A5374"], ["#28476D", "#546F92"]];
+  var seed = 7;
+  function rnd() { seed = (seed * 16807) % 2147483647; return seed / 2147483647; }
+  function pick(list) { return list[Math.floor(rnd() * list.length)]; }
+
+  var blendCache = {};
+  function blend(a, b, t) {
+    if (t <= .01) return a;
+    if (t >= .99) return b;
+    t = Math.round(t * 12) / 12;
+    var key = a + b + t;
+    if (blendCache[key]) return blendCache[key];
+    var x = parseInt(a.slice(1), 16), y = parseInt(b.slice(1), 16), out = "rgb(";
+    [16, 8, 0].forEach(function (s, i) { out += Math.round(mix(x >> s & 255, y >> s & 255, t)) + (i < 2 ? "," : ")"); });
+    return (blendCache[key] = out);
+  }
+
+  var HAIR = ["short", "side", "long", "bun", "curly", "bob", "bald", "turban", "short", "long", "cap"];
+  var WEAR = ["tee", "collar", "kurta", "blazer", "tee", "hood"];
+  function person(shirts) {
+    var cool = pick(COOL);
+    return {
+      hair: pick(HAIR), wear: pick(WEAR), glasses: rnd() < .24, beard: rnd() < .22, wide: .92 + rnd() * .16,
+      cool: { shirt: cool[0], skin: cool[1], hair: "#0A1829", trim: "#35506F" },
+      warm: { shirt: pick(shirts), skin: pick(SKIN), hair: rnd() < .8 ? "#17212B" : "#35455B", trim: PAPER },
+      heat: 0, hot: 0, hop: 0, vy: 0, lx: 0, ly: 0, blink: rnd() * 5, smile: 0, phase: rnd() * 6.28
+    };
+  }
+
+  function draw(c, f, x, y, r, body) {
+    var t = f.heat, k = f.cool, w = f.warm;
+    var skin = blend(k.skin, w.skin, t), shirt = blend(k.shirt, w.shirt, t), hair = blend(k.hair, w.hair, t);
+    var trim = blend(k.trim, w.shirt === PAPER || w.shirt === WHITE ? NAVY : w.trim, t), ink = blend("#0A1829", "#17212B", t);
+    var lx = f.lx, ly = f.ly, W = r * f.wide, P = Math.PI;
+    var style = f.hair;
+    if (f.beard && (style === "long" || style === "bun" || style === "bob")) style = "side";
+    c.save(); c.translate(x, y - f.hop * r);
+    c.lineCap = c.lineJoin = "round";
+    /* hair behind */
+    c.fillStyle = hair;
+    if (style === "long") { c.beginPath(); c.moveTo(-1.02 * W, 0); c.bezierCurveTo(-1.35 * W, -1.6 * r, 1.35 * W, -1.6 * r, 1.02 * W, 0); c.lineTo(1.12 * W, 1.9 * r); c.lineTo(-1.12 * W, 1.9 * r); c.fill(); }
+    if (style === "bob") { c.beginPath(); c.moveTo(-1.1 * W, .85 * r); c.bezierCurveTo(-1.5 * W, -1.75 * r, 1.5 * W, -1.75 * r, 1.1 * W, .85 * r); c.fill(); }
+    if (style === "bun") { c.beginPath(); c.arc(-lx * .3 * r, -1.32 * r, .42 * r, 0, 7); c.fill(); }
+    /* body */
+    var h = body * r;
+    c.fillStyle = shirt;
+    c.beginPath(); c.moveTo(-1.95 * W, h); c.bezierCurveTo(-1.95 * W, 1.75 * r, -1.45 * W, 1.55 * r, -.42 * W, 1.24 * r);
+    c.lineTo(.42 * W, 1.24 * r); c.bezierCurveTo(1.45 * W, 1.55 * r, 1.95 * W, 1.75 * r, 1.95 * W, h); c.closePath(); c.fill();
+    if (f.wear === "hood") { c.strokeStyle = trim; c.lineWidth = .09 * r; c.beginPath(); c.moveTo(-.2 * r, 1.75 * r); c.lineTo(-.24 * r, 2.35 * r); c.moveTo(.2 * r, 1.75 * r); c.lineTo(.24 * r, 2.3 * r); c.stroke(); }
+    if (f.wear === "kurta") { c.strokeStyle = trim; c.lineWidth = .09 * r; c.beginPath(); c.moveTo(0, 1.6 * r); c.lineTo(0, Math.min(h, 2.75 * r)); c.stroke(); }
+    if (f.wear === "blazer") { c.fillStyle = trim; c.beginPath(); c.moveTo(-.44 * W, 1.24 * r); c.lineTo(0, Math.min(h, 3 * r)); c.lineTo(.44 * W, 1.24 * r); c.fill(); }
+    if (f.wear === "open") {
+      c.fillStyle = f.tee; c.beginPath(); c.moveTo(-.5 * W, 1.24 * r); c.quadraticCurveTo(-.86 * W, 2.2 * r, -.74 * W, h); c.lineTo(.74 * W, h); c.quadraticCurveTo(.86 * W, 2.2 * r, .5 * W, 1.24 * r); c.fill();
+      c.strokeStyle = f.edge; c.lineWidth = .05 * r; c.beginPath(); c.moveTo(-.5 * W, 1.24 * r); c.quadraticCurveTo(-.86 * W, 2.2 * r, -.74 * W, h); c.moveTo(.5 * W, 1.24 * r); c.quadraticCurveTo(.86 * W, 2.2 * r, .74 * W, h); c.stroke();
+      c.strokeStyle = f.neck; c.lineWidth = .3 * r; c.beginPath(); c.moveTo(-.4 * W, 1.27 * r); c.quadraticCurveTo(0, 1.88 * r, .4 * W, 1.27 * r); c.stroke();
+    }
+    /* neck */
+    c.fillStyle = skin; c.beginPath(); c.moveTo(-.38 * W, .6 * r); c.lineTo(-.4 * W, 1.27 * r); c.quadraticCurveTo(0, 1.85 * r, .4 * W, 1.27 * r); c.lineTo(.38 * W, .6 * r); c.fill();
+    c.globalAlpha = .22; c.fillStyle = ink; c.beginPath(); c.ellipse(0, .84 * r, .5 * W, .36 * r, 0, 0, P); c.fill(); c.globalAlpha = 1;
+    if (f.wear === "collar") { c.fillStyle = trim; c.beginPath(); c.moveTo(-.46 * W, 1.16 * r); c.lineTo(-.62 * W, 1.6 * r); c.lineTo(-.06 * W, 1.72 * r); c.closePath(); c.moveTo(.46 * W, 1.16 * r); c.lineTo(.62 * W, 1.6 * r); c.lineTo(.06 * W, 1.72 * r); c.fill(); }
+    if (f.wear === "open") [-1, 1].forEach(function (s) {
+      c.fillStyle = f.fold; c.beginPath(); c.moveTo(s * .4 * W, 1.06 * r); c.lineTo(s * .98 * W, 1.5 * r); c.lineTo(s * .82 * W, 2.02 * r); c.lineTo(s * .52 * W, 1.62 * r); c.closePath(); c.fill();
+    });
+    /* head */
+    c.fillStyle = skin;
+    c.beginPath(); c.arc((-.86 - lx * .1) * W, .06 * r, .17 * r, 0, 7); c.arc((.86 - lx * .1) * W, .06 * r, .17 * r, 0, 7); c.fill();
+    c.beginPath(); c.ellipse(0, 0, .85 * W, r, 0, 0, 7); c.fill();
+    if (f.beard) { c.fillStyle = hair; c.beginPath(); c.moveTo(-.85 * W, .05 * r); c.bezierCurveTo(-.8 * W, 1.45 * r, .8 * W, 1.45 * r, .85 * W, .05 * r); c.bezierCurveTo((.55 + lx * .2) * W, .55 * r, (-.55 + lx * .2) * W, .55 * r, -.85 * W, .05 * r); c.fill(); }
+    /* hair front */
+    c.fillStyle = hair; var s = lx * .14 * W, up = ly * .1 * r;
+    if (f.cap) {
+      [[-.72, -.36, .23], [-.42, -.44, .24], [-.1, -.42, .25], [.24, -.44, .24], [.56, -.4, .23], [.78, -.3, .18], [-.86, -.14, .16], [.86, -.12, .15]].forEach(function (q) { c.beginPath(); c.arc(q[0] * W + s * .6, q[1] * r + up, q[2] * r, 0, 7); c.fill(); });
+      c.fillStyle = f.cap;
+    }
+    c.beginPath();
+    if (style === "short") { c.moveTo(-.9 * W, -.06 * r); c.bezierCurveTo(-1.05 * W, -1.5 * r, 1.05 * W, -1.5 * r, .9 * W, -.06 * r); c.bezierCurveTo(.8 * W, -.62 * r + up, .3 * W + s, -.6 * r + up, s, -.58 * r + up); c.bezierCurveTo(-.4 * W + s, -.55 * r + up, -.8 * W, -.6 * r + up, -.9 * W, -.06 * r); }
+    if (style === "side" || style === "bun") { c.moveTo(-.9 * W, .02 * r); c.bezierCurveTo(-1.12 * W, -1.62 * r, 1.12 * W, -1.5 * r, .9 * W, .02 * r); c.bezierCurveTo(.82 * W, -.5 * r, .5 * W + s, -.7 * r + up, -.25 * W + s, -.86 * r + up); c.bezierCurveTo(-.45 * W + s, -.6 * r + up, -.8 * W, -.45 * r, -.9 * W, .02 * r); }
+    if (style === "long") { c.moveTo(-.98 * W, .5 * r); c.bezierCurveTo(-1.2 * W, -1.6 * r, 1.2 * W, -1.6 * r, .98 * W, .5 * r); c.bezierCurveTo(.85 * W, -.2 * r, .4 * W + s, -.6 * r + up, s, -.88 * r + up); c.bezierCurveTo(-.4 * W + s, -.6 * r + up, -.85 * W, -.2 * r, -.98 * W, .5 * r); }
+    if (style === "bob") { c.moveTo(-1.02 * W, .4 * r); c.bezierCurveTo(-1.2 * W, -1.6 * r, 1.2 * W, -1.6 * r, 1.02 * W, .4 * r); c.lineTo(.84 * W, -.32 * r + up); c.lineTo(-.84 * W, -.32 * r + up); }
+    if (style === "turban") { c.moveTo(-.98 * W, -.22 * r); c.bezierCurveTo(-1.45 * W, -1.75 * r, 1.45 * W, -1.75 * r, .98 * W, -.22 * r); c.quadraticCurveTo(s, -.95 * r + up, -.98 * W, -.22 * r); }
+    if (style === "quiff") { c.moveTo(-.9 * W, .06 * r); c.bezierCurveTo(-1.02 * W, -.5 * r, -1.05 * W, -1.05 * r, -.62 * W, -1.3 * r); c.bezierCurveTo(-.3 * W, -1.62 * r, .5 * W, -1.72 * r, .86 * W, -1.3 * r); c.bezierCurveTo(1.12 * W, -1 * r, .98 * W, -.5 * r, .9 * W, .06 * r); c.bezierCurveTo(.84 * W, -.3 * r, .78 * W, -.5 * r, .6 * W + s, -.6 * r + up); c.bezierCurveTo(.2 * W + s, -.42 * r + up, -.2 * W + s, -.74 * r + up, -.52 * W + s, -.62 * r + up); c.bezierCurveTo(-.76 * W, -.5 * r, -.84 * W, -.3 * r, -.9 * W, .06 * r); }
+    if (f.cap) {
+      c.moveTo(-.93 * W, -.36 * r); c.bezierCurveTo(-1 * W, -1.5 * r, 1 * W, -1.5 * r, .93 * W, -.36 * r); c.quadraticCurveTo(s, -.66 * r + up, -.93 * W, -.36 * r); c.fill();
+      c.fillStyle = f.brim; c.beginPath(); c.moveTo(-.86 * W + s * 2.2, -.4 * r + up); c.quadraticCurveTo(s * 2.4, -.8 * r + up, .86 * W + s * 2.2, -.4 * r + up); c.quadraticCurveTo(.8 * W + s * 2.4, -.2 * r + up, .5 * W + s * 2.4, -.25 * r + up); c.quadraticCurveTo(s * 2.4, -.36 * r + up, -.5 * W + s * 2.4, -.25 * r + up); c.quadraticCurveTo(-.8 * W + s * 2.4, -.2 * r + up, -.86 * W + s * 2.2, -.4 * r + up); c.fill();
+      c.fillStyle = f.brim; c.beginPath(); c.arc(s * .5, -1.21 * r, .08 * r, 0, 7);
+    } else if (style === "cap") { c.moveTo(-.9 * W, -.32 * r); c.bezierCurveTo(-.95 * W, -1.45 * r, .95 * W, -1.45 * r, .9 * W, -.32 * r); c.lineTo((1.15 + lx * .25) * W, -.24 * r + up); c.quadraticCurveTo(s, -.55 * r + up, (-1.0 + lx * .1) * W, -.3 * r + up); }
+    c.fill();
+    if (style === "curly") { [[-.8, -.35, .34], [-.62, -.78, .38], [-.18, -1.02, .4], [.3, -1, .4], [.68, -.72, .37], [.83, -.32, .32]].forEach(function (q) { c.beginPath(); c.arc(q[0] * W, q[1] * r, q[2] * r, 0, 7); c.fill(); }); }
+    if (style === "turban") { c.strokeStyle = trim; c.lineWidth = .06 * r; c.beginPath(); c.moveTo(-.85 * W, -.6 * r); c.quadraticCurveTo(-.1 * W + s, -1.25 * r, .6 * W + s, -1.3 * r); c.moveTo(.85 * W, -.6 * r); c.quadraticCurveTo(.4 * W + s, -1 * r, -.05 * W + s, -1.08 * r); c.stroke(); }
+    /* face */
+    var ex = lx * .26 * W, ey = ly * .2 * r - .02 * r, gap = (.34 - Math.abs(lx) * .03) * W;
+    c.fillStyle = c.strokeStyle = ink;
+    var shut = f.blink > 0 && f.blink < .13;
+    [-1, 1].forEach(function (side) {
+      c.beginPath();
+      if (shut) { c.lineWidth = .07 * r; c.moveTo(ex + side * gap - .1 * r, ey); c.lineTo(ex + side * gap + .1 * r, ey); c.stroke(); }
+      else { c.ellipse(ex + side * gap, ey, .088 * r, .115 * r, 0, 0, 7); c.fill(); }
+    });
+    c.lineWidth = .07 * r;
+    c.beginPath(); c.moveTo(ex * 1.25, ey + .1 * r); c.lineTo(ex * 1.25 + (lx < 0 ? -.08 : .08) * r, ey + .33 * r); c.lineTo(ex * 1.25, ey + .35 * r); c.stroke();
+    if (f.beard) c.strokeStyle = skin;
+    var my = ey + .57 * r, sm = f.smile;
+    c.beginPath(); c.moveTo(ex - (.16 + sm * .1) * r, my - sm * .06 * r); c.quadraticCurveTo(ex, my + sm * .2 * r, ex + (.16 + sm * .1) * r, my - sm * .06 * r); c.stroke();
+    if (f.glasses) { c.strokeStyle = ink; c.lineWidth = .065 * r; c.beginPath(); c.arc(ex - gap, ey, .25 * r, 0, 7); c.moveTo(ex + gap + .25 * r, ey); c.arc(ex + gap, ey, .25 * r, 0, 7); c.moveTo(ex - gap + .25 * r, ey); c.lineTo(ex + gap - .25 * r, ey); c.stroke(); }
+    if (f.arm) arms(c, f, r, W, h, skin, shirt);
+    c.restore();
+  }
+  /* One arm by the side, the outer one up: a peace sign or a wave */
+  function arms(c, f, r, W, h, skin, shirt) {
+    function limb(colour, w, pts) { c.strokeStyle = colour; c.lineWidth = w * r; c.beginPath(); c.moveTo(pts[0] * r, pts[1] * r); for (var i = 2; i < pts.length; i += 2) c.lineTo(pts[i] * r, pts[i + 1] * r); c.stroke(); }
+    var o = f.side, i = -o, w = f.wide;
+    if (f.rolled) limb(shirt, .86, [i * 1.5 * w, 2.05, i * 1.66 * w, 9]);
+    else { limb(skin, .54, [i * 1.52 * w, 2.4, i * 1.62 * w, 9]); c.lineCap = "butt"; limb(shirt, .92, [i * 1.49 * w, 1.98, i * 1.58 * w, 3.02]); c.lineCap = "round"; limb(f.edge, .06, [i * 1.12 * w, 3.02, i * 2.04 * w, 2.96]); }
+    limb(f.edge, .05, [i * 1.04 * w, 2.25, i * 1.12 * w, 9]);
+    if (!f.up) return;
+    /* outer arm */
+    var ex = o * 2.02, ey = 3.3, a = (o > 0 ? -76 : -104) * Math.PI / 180 + (calm ? 0 : Math.sin(f.phase + performance.now() / 260) * (f.rolled ? .13 : .05)), L = 1.75, hx = ex + Math.cos(a) * L, hy = ey + Math.sin(a) * L;
+    limb(skin, .52, [o * 1.6 * w, 2.4, ex, ey, hx, hy]);
+    if (f.rolled) { var q = .34; limb(shirt, .84, [o * 1.5 * w, 2.05, ex, ey, ex + Math.cos(a) * L * q, ey + Math.sin(a) * L * q]); c.lineCap = "butt"; limb(f.fold, .9, [ex + Math.cos(a) * L * (q + .06), ey + Math.sin(a) * L * (q + .06), ex + Math.cos(a) * L * (q + .26), ey + Math.sin(a) * L * (q + .26)]); c.lineCap = "round"; }
+    else { c.lineCap = "butt"; limb(shirt, .92, [o * 1.46 * w, 1.92, o * 1.86 * w, 2.84]); c.lineCap = "round"; }
+    c.fillStyle = skin; c.beginPath(); c.arc(hx * r, hy * r, .33 * r, 0, 7); c.fill();
+    (f.rolled ? [[-.42, .56], [-.14, .66], [.14, .66], [.42, .56]] : [[-.2, .74], [.22, .74]]).forEach(function (g) { var b = a + g[0]; limb(skin, .17, [hx + Math.cos(b) * .18, hy + Math.sin(b) * .18, hx + Math.cos(b) * g[1], hy + Math.sin(b) * g[1]]); });
+    if (f.rolled) limb(skin, .17, [hx, hy, hx + Math.cos(a - o * 1.25) * .5, hy + Math.sin(a - o * 1.25) * .5]);
+    else limb("#C48B60", .06, [hx - .16, hy + .02, hx + .14, hy - .02]);
+  }
+
+  function live(f, dt, tx, ty) {
+    var e = calm ? 1 : 1 - Math.pow(.001, dt);
+    f.lx += (tx - f.lx) * e; f.ly += (ty - f.ly) * e;
+    f.heat += (f.hot - f.heat) * (calm ? 1 : 1 - Math.pow(.0004, dt));
+    f.smile += (f.hot - f.smile) * e;
+    if (calm) return;
+    f.blink -= dt; if (f.blink < 0) f.blink = 2 + Math.random() * 5;
+    if (f.hop > 0 || f.vy > 0) { f.vy -= 11 * dt; f.hop += f.vy * dt; if (f.hop <= 0) { f.hop = 0; f.vy = 0; } }
+  }
+  function look(fx, fy, px, py, reach) {
+    var dx = px - fx, dy = py - fy, d = Math.sqrt(dx * dx + dy * dy) || 1, m = Math.min(1, d / reach);
+    return [dx / d * m, dy / d * m];
+  }
+  /* The logo's four rays */
+  function rays(c, x, y, r, t, colour) {
+    c.save(); c.translate(x, y); c.strokeStyle = colour; c.lineWidth = r * .27; c.lineCap = "round";
+    [-88, -52, -21, 14].forEach(function (a, i) {
+      var q = clamp(t * 1.6 - i * .2); if (q <= 0) return;
+      a = a * Math.PI / 180; var from = r * 1.75, to = from + r * [.95, .85, .9, .55][i] * q;
+      c.beginPath(); c.moveTo(Math.cos(a) * from, Math.sin(a) * from); c.lineTo(Math.cos(a) * to, Math.sin(a) * to); c.stroke();
+    });
+    c.restore();
+  }
+
+  /* A canvas that only runs while it is on screen */
+  function scene(canvas, build, frame) {
+    var o = { c: canvas.getContext("2d"), w: 0, h: 0, on: false, t: 0, px: -1, py: -1, near: false, canvas: canvas }, last = 0, raf = 0;
+    function size() {
+      var b = canvas.getBoundingClientRect(), d = Math.min(2, devicePixelRatio || 1);
+      if (!b.width || (Math.abs(b.width - o.w) < 1 && Math.abs(b.height - o.h) < 1)) return;
+      /* phones resize the page as the address bar hides: keep the crowd unless the width changed */
+      var fresh = Math.abs(b.width - o.w) >= 1 || Math.abs(b.height - o.h) > 140;
+      if (!fresh) return;
+      o.w = b.width; o.h = b.height; canvas.width = Math.round(o.w * d); canvas.height = Math.round(o.h * d);
+      o.d = d; build(o); if (!o.on || calm) tick(performance.now());
+    }
+    function tick(now) {
+      var dt = Math.min(.05, (now - last) / 1000 || 0); last = now; o.t += dt;
+      o.c.setTransform(o.d, 0, 0, o.d, 0, 0); o.c.clearRect(0, 0, o.w, o.h);
+      frame(o, dt);
+      if (o.on) raf = requestAnimationFrame(tick);
+    }
+    new IntersectionObserver(function (e) {
+      var on = e[e.length - 1].isIntersecting; if (on === o.on) return; o.on = on;
+      cancelAnimationFrame(raf); if (on) { last = performance.now(); raf = requestAnimationFrame(tick); }
+    }).observe(canvas);
+    new ResizeObserver(size).observe(canvas);
+    var area = canvas.closest("section");
+    area.addEventListener("pointermove", function (e) { var b = canvas.getBoundingClientRect(); o.px = e.clientX - b.left; o.py = e.clientY - b.top; o.near = e.pointerType === "mouse"; });
+    area.addEventListener("pointerleave", function () { o.near = false; });
+    area.addEventListener("pointerdown", function (e) { var b = canvas.getBoundingClientRect(); o.tap = [e.clientX - b.left, e.clientY - b.top]; });
+    o.size = size; size();
+    return o;
+  }
+  function through(el) { var b = el.getBoundingClientRect(); return clamp(-b.top / Math.max(1, b.height - innerHeight)); }
+
+  var head = $(".top"), covered = false;
+  function set(f, o) { for (var k in o) f[k] = o[k]; return f; }
+
+  /* The two founders, drawn. Siddharth: cap, open half-sleeve shirt, white tee.
+     Shivam: brown shirt with rolled sleeves, black tee. */
+  function founders(cap) {
+    seed = 5;
+    var a = set(person([NAVY]), { hair: "cap", cap: cap, brim: cap === WHITE ? "#E2D5BF" : "#D65F20", glasses: false, beard: false, wear: "open", wide: .96, tee: WHITE, neck: "#E9E4DA", edge: "#0A1829", fold: "#35455B", arm: true, up: true, side: -1, rolled: false });
+    var b = set(person(["#7B4728"]), { hair: "quiff", glasses: false, beard: false, wear: "open", wide: 1.03, tee: "#17212B", neck: "#2B3642", edge: "#58301A", fold: "#965A36", arm: true, up: true, side: 1, rolled: true });
+    a.warm = { shirt: NAVY, skin: "#E3B48E", hair: "#17212B", trim: PAPER };
+    b.warm = { shirt: "#7B4728", skin: "#D9A177", hair: "#17212B", trim: PAPER };
+    [a, b].forEach(function (f) { f.hot = f.heat = f.smile = 1; });
+    return [a, b];
+  }
+
+  /* ---------- 1. A question becomes an answer ---------- */
+  var ask = $("#ask"), hello = $(".hello"), answer = $(".answer"), mean = $(".mean"), folk;
+  function glyph(ch, want) {
+    var k = document.createElement("canvas"), c = k.getContext("2d", { willReadFrequently: true }), W = 320, H = 420, out, s;
+    k.width = W; k.height = H; c.font = "800 400px 'Bricolage Grotesque', sans-serif"; c.textAlign = "center"; c.fillText(ch, W / 2, 350);
+    var d = c.getImageData(0, 0, W, H).data, x0 = W, x1 = 0, y0 = H, y1 = 0, x, y;
+    for (y = 0; y < H; y++) for (x = 0; x < W; x++) if (d[(y * W + x) * 4 + 3] > 120) { x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y); y1 = Math.max(y1, y); }
+    for (s = 60; s > 8; s -= .5) {
+      out = [];
+      for (var j = 0, yy = y0 + s * .36; yy < y1; yy += s * .84, j++) for (x = (x0 + x1) / 2 - s * 9 + (j % 2 ? s / 2 : 0); x < x1; x += s) {
+        if (x > x0 && d[(Math.round(yy) * W + Math.round(x)) * 4 + 3] > 120) out.push([x - (x0 + x1) / 2, yy - y0]);
+      }
+      if (out.length >= want) break;
+    }
+    return { pts: out, s: s, w: x1 - x0, h: y1 - y0 };
+  }
+  var mark = scene($("#mark"), function (o) {
+    var small = o.w < 861, n = small ? 54 : 84, G = [glyph("?", n), glyph("!", n)], most = Math.max(G[0].pts.length, G[1].pts.length);
+    var bx = small ? o.w * .5 : o.w * .77, top = small ? o.h * .5 : o.h * .17, room = small ? o.h * .47 : o.h * .77;
+    seed = 31; folk = []; o.dot = null;
+    G.forEach(function (g) { g.k = Math.min(room / g.h, (small ? o.w * .8 : o.w * .36) / g.w); });
+    for (var i = 0; i < most; i++) {
+      var f = person([ORANGE]);
+      f.cool = { shirt: pick([WHITE, PAPER, "#E2D5BF", "#C9D0DA", "#5B7396"]), skin: pick(SKIN), hair: "#0A1829", trim: NAVY };
+      f.at = G.map(function (g) { var p = g.pts[i]; return p ? { x: bx + p[0] * g.k, y: top + p[1] * g.k, r: g.s * g.k * .29, dot: p[1] > g.h * .74 } : { x: bx + (rnd() - .5) * o.w * .5, y: o.h * 1.2, r: g.s * g.k * .29 }; });
+      f.x = o.w * (.5 + rnd() * .5); f.y = o.h * (1.1 + rnd() * .5); f.r = f.at[0].r; f.lag = rnd() * .3; f.wait = f.lag; folk.push(f);
+    }
+    var d = folk.filter(function (f) { return f.at[1].dot; }), sx = 0, sy = 0; d.forEach(function (f) { sx += f.at[1].x; sy += f.at[1].y; });
+    o.dot = [sx / d.length, sy / d.length]; o.form = -1;
+  }, function (o, dt) {
+    var c = o.c, w = o.w, h = o.h, p = through(ask), now = p > .2 ? 1 : 0;
+    if (now !== o.form) { o.form = now; folk.forEach(function (f) { f.wait = calm ? 0 : f.lag; }); }
+    var away = smooth(part(p, .1, .21)), come = smooth(part(p, .22, .33)), open = part(p, .52, .82), R = open * open * (Math.hypot(Math.max(o.dot[0], w - o.dot[0]), Math.max(o.dot[1], h - o.dot[1])) + 20);
+    hello.style.opacity = 1 - away; hello.style.transform = away ? "translateY(" + -away * 10 + "vh)" : ""; hello.style.visibility = away > .98 ? "hidden" : "";
+    answer.style.opacity = come; answer.style.webkitMaskImage = answer.style.maskImage = R > 0 ? 'radial-gradient(circle at ' + o.dot[0].toFixed(1) + 'px ' + o.dot[1].toFixed(1) + 'px, transparent ' + R.toFixed(1) + 'px, #000 ' + (R + 1).toFixed(1) + 'px)' : 'none'; Array.prototype.forEach.call(answer.children, function (e) { e.style.transform = "translateY(" + (1 - come) * 10 + "vh)"; }); answer.style.visibility = come < .01 ? "hidden" : "";
+    mean.style.clipPath = "circle(" + R.toFixed(1) + "px at " + o.dot[0].toFixed(1) + "px " + o.dot[1].toFixed(1) + "px)";
+    covered = R > Math.hypot(o.dot[0], o.dot[1]); head.classList.toggle("past", p > .08);
+    folk.forEach(function (f) {
+      var g = f.at[now];
+      if (f.wait > 0) f.wait -= dt;
+      else {
+        var dx = g.x - f.x, dy = g.y - f.y, e = calm ? 1 : 1 - Math.pow(.01, dt);
+        f.x += dx * e; f.y += dy * e; f.r += (g.r - f.r) * e; f.walk = Math.hypot(dx, dy) > 6;
+        var hot = now && g.dot ? 1 : 0; if (hot && !f.hot && !f.vy && !calm) f.vy = 2.4; f.hot = hot;
+      }
+      var l = o.near ? look(f.x, f.y, o.px, o.py, 220) : f.walk ? look(f.x, f.y, g.x, g.y, 60) : now ? look(f.x, f.y, o.dot[0], o.dot[1], 80) : look(f.x, f.y, w * .2, h * .5, 300);
+      live(f, dt, l[0], l[1]);
+    });
+    if (R < Math.hypot(w, h)) folk.slice().sort(function (a, b) { return a.y - b.y; }).forEach(function (f) { draw(c, f, f.x, f.y - (f.walk && !calm ? Math.abs(Math.sin(o.t * 11 + f.phase)) * f.r * .28 : 0), f.r, 2.35); });
+    if (R > 0) { c.fillStyle = ORANGE; c.beginPath(); c.arc(o.dot[0], o.dot[1], R, 0, 7); c.fill(); }
+  });
+
+  /* ---------- 2. One ball, two heads ---------- */
+  var duo;
+  scene($("#pair"), function (o) {
+    var small = o.w < 861; duo = founders(ORANGE);
+    var floor = $(".two-in").getBoundingClientRect().bottom - o.canvas.getBoundingClientRect().top;
+    var bar = $(".names").offsetHeight, r = Math.min(o.w * (small ? .094 : .084), (o.h - bar - floor) / 5.5);
+    duo.forEach(function (f, i) { f.x = o.w * (small ? [.29, .71] : [.26, .74])[i]; f.r = r * (i ? 1.05 : 1); f.y = o.h - bar - r * (i ? 3.42 : 3.2); });
+    o.r = r; o.floor = floor; o.go = 0;
+  }, function (o, dt) {
+    var c = o.c, r = o.r, b = r * .34, T = 1.25; o.go += dt;
+    var n = Math.floor(o.go / T), u = calm ? .5 : o.go / T - n, from = duo[n % 2], to = duo[(n + 1) % 2];
+    if (n !== o.n) { o.n = n; if (n && !calm) from.vy = 1.9; }
+    var y0 = from.y - r * 1.34 - b, y1 = to.y - r * 1.34 - b, peak = Math.max(o.floor + b + 8, Math.min(y0, y1) - r * 2), x = mix(from.x, to.x, u), y = mix(y0, y1, u) - (Math.min(y0, y1) - peak) * 4 * u * (1 - u);
+    duo.forEach(function (f) { var l = look(f.x, f.y, x, y, r * 2); live(f, dt, l[0], l[1]); draw(c, f, f.x, f.y, r, 6); });
+    var sq = calm ? 0 : Math.max(0, .22 - Math.min(u, 1 - u) * 3);
+    c.fillStyle = ORANGE; c.beginPath(); c.ellipse(x, y + b * sq, b * (1 + sq), b * (1 - sq), 0, 0, 7); c.fill();
+  });
+
+  /* ---------- 3. The ball turns every no into a yes ---------- */
+  var no = $("#no"), lines = all("#no li"), word = $(".flip");
+  scene($("#hit"), function (o) {
+    o.man = o.w > 860 ? founders(ORANGE)[1] : null; if (!o.man) return;
+    set(o.man, { r: Math.min(o.w * .055, o.h * .13), x: o.w * .83, mood: -.5 }); o.man.y = o.h - o.man.r * 3.1;
+  }, function (o, dt) {
+    var p = through(no), first = .24, gap = .115, r = clamp(Math.min(o.w * .02, o.h * .034), 11, 28);
+    var at = lines.map(function (li, i) {
+      var s = li.firstElementChild.firstElementChild, x = i % 2 ? s.offsetLeft - r * .2 : s.offsetLeft + s.offsetWidth + r * .5;
+      return [clamp(x, r * 1.1, o.w - r * 1.3), li.offsetTop + li.offsetHeight / 2];
+    });
+    lines.forEach(function (li, i) { li.classList.toggle("yes", p >= first + i * gap); });
+    word.classList.toggle("yes", p >= first + 5 * gap);
+    if (o.man) {
+      /* he shakes his head at every no, and warms up with every yes */
+      var m = o.man, won = lines.filter(function (li) { return li.classList.contains("yes"); }).length, glad = word.classList.contains("yes") ? 1 : won / 5 * 1.3 - .5;
+      if (won > (m.won || 0) && !calm) m.vy = 2.2; m.won = won;
+      m.mood += (glad - m.mood) * (calm ? 1 : Math.min(1, dt * 5));
+      live(m, dt, won < 5 && !calm ? Math.sin(o.t * 4.2) * .85 * (1 - won / 6) - .1 : -.55, won < 5 ? .05 : -.05); m.smile = m.mood;
+      o.c.fillStyle = blend("#2C4567", ORANGE, clamp(m.mood)); o.c.beginPath(); o.c.arc(m.x, m.y + m.r * .3, m.r * (2.15 + clamp(m.mood) * .15), 0, 7); o.c.fill();
+      draw(o.c, m, m.x, m.y, m.r, 6);
+    }
+    if (calm) return;
+    var end = [word.offsetLeft + word.offsetWidth / 2, word.offsetTop + word.offsetHeight / 2];
+    at.unshift([o.w + r * 3, at[0][1] - o.h * .3]); at.push(end); at.push([o.w + r * 4, end[1] - o.h * .1]);
+    var t = (p - first) / gap + 1; if (t < 0 || t > 7) return;
+    var i = Math.min(6, Math.floor(t)), u = t - i, a = at[i], b = at[i + 1], x = mix(a[0], b[0], u), y = mix(a[1], b[1], u) - Math.sin(u * Math.PI) * o.h * .05;
+    if (i === 5) x += Math.sin(u * Math.PI) * o.w * .3;
+    o.c.fillStyle = ORANGE; o.c.beginPath(); o.c.arc(x, y, r, 0, 7); o.c.fill();
+    if (i > 0 && u < .3) rays(o.c, a[0], a[1], r * .9, clamp(u * 7), ORANGE);
+  });
+
+  /* ---------- 4. The local ---------- */
+  var city = $("#city"), riders;
+  scene($("#train"), function (o) {
+    seed = 77; riders = [];
+    for (var i = 0; i < 48; i++) { var f = person([PAPER, WHITE, "#C9D0DA", "#E2D5BF"]); f.heat = f.hot = 1; f.up = rnd(); f.sx = rnd() - .5; riders.push(f); }
+    var star = riders[o.w < 700 ? 8 : 15]; star.warm = { shirt: ORANGE, skin: SKIN[1], hair: "#17212B", trim: PAPER }; star.hair = "side"; star.beard = false; star.glasses = false; star.star = true;
+  }, function (o, dt) {
+    var c = o.c, w = o.w, h = o.h, H = Math.min(h * .43, w * .62), top = h - H * 1.24, b = city.getBoundingClientRect(), p = clamp((innerHeight - b.top) / (innerHeight + b.height));
+    var win = H * .62, coach = win * 6.1, shake = calm ? 0 : Math.sin(o.t * 9) * H * .004, X = mix(w * .55, -win * 7, p) - (calm ? 0 : o.t * 0);
+    c.fillStyle = "#E2D5BF"; c.fillRect(0, h - H * .085, w, H * .085); c.fillStyle = "#35455B"; c.fillRect(0, h - H * .1, w, H * .022);
+    c.strokeStyle = "#C9D0DA"; c.lineWidth = Math.max(1.5, H * .008); c.beginPath(); c.moveTo(0, top - H * .2); c.lineTo(w, top - H * .2); c.stroke();
+    for (var k = 0; k < 4; k++) {
+      var x = X + k * (coach + H * .06), y = top + shake; if (x > w || x + coach < 0) continue;
+      c.fillStyle = "#35455B"; c.fillRect(x + coach, y + H * .72, H * .06, H * .1);
+      if (k % 2 === 0) { c.strokeStyle = NAVY; c.lineWidth = H * .016; c.beginPath(); c.moveTo(x + coach * .5 - H * .13, y); c.lineTo(x + coach * .5 + H * .08, y - H * .1); c.lineTo(x + coach * .5 - H * .04, top - H * .2); c.stroke(); }
+      [.13, .24, .76, .87].forEach(function (q) { c.fillStyle = "#17212B"; c.beginPath(); c.arc(x + coach * q, h - H * .19, H * .09, 0, 7); c.fill(); c.fillStyle = "#4A566A"; c.beginPath(); c.arc(x + coach * q, h - H * .19, H * .035, 0, 7); c.fill(); });
+      c.fillStyle = NAVY; c.beginPath(); c.moveTo(x, y + H); c.lineTo(x, y + H * .09); c.quadraticCurveTo(x, y, x + H * .09, y); c.lineTo(x + coach - H * .09, y); c.quadraticCurveTo(x + coach, y, x + coach, y + H * .09); c.lineTo(x + coach, y + H); c.fill();
+      c.fillStyle = PAPER; c.fillRect(x, y + H * .76, coach, H * .06);
+      for (var i = 0; i < 6; i++) {
+        var door = i === 1 || i === 4, wx = x + win * (i + .17), ww = win * .76, wy = y + H * .17, wh = door ? H * .83 : H * .47;
+        c.save(); c.beginPath(); c.rect(wx, wy, ww, wh); c.clip(); c.fillStyle = door ? "#22395A" : "#4A5F80"; c.fillRect(wx, wy, ww, wh);
+        for (var m = 0; m < 2; m++) {
+          var f = riders[k * 12 + i * 2 + m]; if (!f) continue;
+          var r = H * .105 * (f.star ? 1.12 : 1), fx = wx + ww * (f.star ? .5 : m ? .74 : .28) + f.sx * H * .03, fy = wy + H * (door ? .22 : .2) + f.up * H * .05;
+          if (riders[k * 12 + i * 2 + 1 - m] && riders[k * 12 + i * 2 + 1 - m].star) continue;
+          var l = o.near ? look(fx, fy, o.px, o.py, 240) : f.star ? [0, 0] : look(fx, fy, fx - 80, fy + (f.up - .5) * 40, 100);
+          f.smile = f.star ? 1 : .2; f.hot = f.star ? 1 : .2; live(f, dt, l[0], l[1]); f.heat = 1;
+          draw(c, f, fx, fy + (calm ? 0 : Math.sin(o.t * 9 + f.phase) * r * .04), r, 9);
+        }
+        c.restore();
+        if (door) { c.strokeStyle = PAPER; c.lineWidth = H * .014; c.beginPath(); c.moveTo(wx + ww / 2, wy); c.lineTo(wx + ww / 2, wy + wh * (f.star ? 0 : 0)); c.stroke(); }
+        else { c.strokeStyle = NAVY; c.lineWidth = H * .012; c.beginPath(); [.62, .78].forEach(function (q) { c.moveTo(wx, wy + wh * q); c.lineTo(wx + ww, wy + wh * q); }); c.stroke(); }
+      }
+    }
+  });
+
+  /* ---------- 5. A place kept for you ---------- */
+  var trio, guest = false;
+  scene($("#seat"), function (o) {
+    trio = founders(WHITE);
+    seed = 9; var you = set(person([PAPER]), { hair: "bob", glasses: false, beard: false, wear: "blazer", wide: 1 }); you.warm = { shirt: PAPER, skin: "#C88A60", hair: "#17212B", trim: WHITE }; you.hot = you.heat = you.smile = 1; you.show = 0; trio.push(you);
+    var floor = $(".join-in").getBoundingClientRect().bottom - o.canvas.getBoundingClientRect().top;
+    var r = Math.min(o.w * .069, (o.h - floor) / 5); if (o.w < 861) trio.forEach(function (f) { f.up = false; }); if (o.w < 700) r = Math.min(o.w * .095, (o.h - floor) / 5);
+    trio.forEach(function (f, i) { f.r = r; f.x = o.w / 2 + [-1, 1, 0][i] * r * (o.w < 700 ? 3.65 : 4.15); f.y = o.h - r * (i === 2 ? 3.1 : 2.85); }); o.r = r;
+  }, function (o, dt) {
+    var c = o.c, r = o.r, you = trio[2], near = o.near && Math.abs(o.px - you.x) < r * 2 && o.py > you.y - r * 1.6;
+    var want = guest || near || (o.tapped > 0) ? 1 : 0; if (o.tap) { o.tapped = 3; o.tap = null; } o.tapped = Math.max(0, (o.tapped || 0) - dt);
+    if (want && you.show < .05 && !calm) trio.forEach(function (f, i) { if (i < 2) f.vy = 3; });
+    you.show += (want - you.show) * (calm ? 1 : 1 - Math.pow(.001, dt));
+    trio.forEach(function (f, i) {
+      if (i === 2) return; var l = you.show > .3 ? look(f.x, f.y, you.x, you.y, r) : o.near ? look(f.x, f.y, o.px, o.py, 260) : look(f.x, f.y, o.w * .25, o.h * .2, 300);
+      live(f, dt, l[0], l[1]); draw(c, f, f.x, f.y + (calm ? 0 : Math.sin(o.t * 1.5 + f.phase) * r * .02), r, 6);
+    });
+    c.save(); c.globalAlpha = 1 - you.show; c.strokeStyle = NAVY; c.lineWidth = Math.max(2, r * .045); c.setLineDash([r * .2, r * .15]); if (!calm) c.lineDashOffset = -o.t * r * .18;
+    c.beginPath(); c.ellipse(you.x, you.y, r * .85, r, 0, 0, 7); c.stroke();
+    c.beginPath(); c.moveTo(you.x - 1.75 * r, o.h + 9); c.bezierCurveTo(you.x - 1.75 * r, you.y + 1.8 * r, you.x - 1.3 * r, you.y + 1.6 * r, you.x - .42 * r, you.y + 1.24 * r); c.lineTo(you.x + .42 * r, you.y + 1.24 * r); c.bezierCurveTo(you.x + 1.3 * r, you.y + 1.6 * r, you.x + 1.75 * r, you.y + 1.8 * r, you.x + 1.75 * r, o.h + 9); c.stroke();
+    c.setLineDash([]); c.fillStyle = NAVY; c.font = "italic 400 " + r * .78 + "px 'Instrument Serif', serif"; c.textAlign = "center"; c.fillText("You", you.x, you.y + r * .24); c.restore();
+    if (you.show > .02) { live(you, dt, 0, -.1); draw(c, you, you.x, you.y + (1 - you.show) * r * 6, r, 6); }
+  });
+  all("[data-cheer]").forEach(function (b) {
+    ["pointerenter", "focus"].forEach(function (e) { b.addEventListener(e, function () { guest = true; }); });
+    ["pointerleave", "blur"].forEach(function (e) { b.addEventListener(e, function () { guest = false; }); });
+  });
+
+  /* ---------- Header colour follows the page ---------- */
+  var toned = all("section[data-tone]");
+  function tone() {
+    var now = covered ? "shot" : "clear";
+    toned.forEach(function (s) { if (s.getBoundingClientRect().top <= 42) now = s.dataset.tone; });
+    if (head.dataset.tone !== now) head.dataset.tone = now;
+    if (scrollY > innerHeight * .5) head.classList.add("past");
+  }
+  var queued = false;
+  addEventListener("scroll", function () { if (!queued) { queued = true; requestAnimationFrame(function () { queued = false; tone(); }); } }, { passive: true });
+  tone();
+
+  /* Fonts change the headline height, so place the crowd again once they arrive */
+  if (document.fonts) document.fonts.ready.then(function () { mark.w = 0; mark.size(); });
+})();
+
+</script>
+</body>
+</html>
