@@ -19,3 +19,218 @@
 }
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth}
+body{font:400 1.0625rem/1.6 'Instrument Sans',sans-serif;color:var(--ink);background:var(--white);overflow-x:hidden}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--blue);outline-offset:4px}
+section{padding:clamp(72px,10vw,144px) var(--pad)}
+h1,h2,h3{font-family:var(--display);line-height:1.05;letter-spacing:-.025em;text-wrap:balance}
+h2{font-size:clamp(2.1rem,5vw,4.2rem);font-weight:800;max-width:16ch;margin-bottom:clamp(36px,5vw,72px)}
+
+/* Header */
+header{position:sticky;top:0;z-index:10;background:var(--taxi);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 28px;padding:16px var(--pad)}
+.logo{font:800 1.3rem/1 var(--display);letter-spacing:-.03em;text-decoration:none}
+nav{display:flex;gap:clamp(18px,2.5vw,34px)}
+nav a{text-decoration:none;font-weight:600;padding:8px 0;background:linear-gradient(currentColor,currentColor) 0 90%/0 2px no-repeat;transition:background-size .3s var(--ease)}
+nav a:hover{background-size:100% 2px}
+
+/* Buttons */
+.btn{display:inline-block;padding:16px 26px;font-weight:600;text-decoration:none;background:var(--ink);color:var(--white);border:2px solid var(--ink);transition:background .25s,color .25s}
+.btn:hover{background:transparent;color:var(--ink)}
+.btn.line{background:transparent;color:var(--ink)}
+.btn.line:hover{background:var(--ink);color:var(--white)}
+.actions{display:flex;flex-wrap:wrap;gap:14px}
+
+/* Hero */
+.hero{background:var(--taxi);min-height:calc(100svh - 72px);display:flex;flex-direction:column;justify-content:space-between;gap:56px;padding-top:clamp(48px,8vw,110px);padding-bottom:clamp(40px,5vw,72px)}
+h1{position:relative;font-size:clamp(3rem,11.2vw,10.5rem);font-weight:800;line-height:.98;letter-spacing:-.045em}
+.w{display:inline-block;transition:filter .5s var(--ease),opacity .5s}
+.js .w{filter:blur(.12em);opacity:.55}
+.js .w.sharp{filter:none;opacity:1}
+.likes{filter:blur(.05em);opacity:.6}
+.js .likes.done{filter:blur(.05em);opacity:.6}
+.js .likes.done:hover{filter:none;opacity:1}
+.focus{position:absolute;left:0;top:0;pointer-events:none;opacity:0;transition:transform .42s var(--ease),width .42s var(--ease),height .42s var(--ease),opacity .2s}
+.focus i{position:absolute;width:clamp(16px,2.4vw,34px);aspect-ratio:1;border:solid var(--blue);border-width:0}
+.focus i:nth-child(1){left:0;top:0;border-width:4px 0 0 4px}
+.focus i:nth-child(2){right:0;top:0;border-width:4px 4px 0 0}
+.focus i:nth-child(3){left:0;bottom:0;border-width:0 0 4px 4px}
+.focus i:nth-child(4){right:0;bottom:0;border-width:0 4px 4px 0}
+.hero-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:32px}
+.hero-foot p{font-size:clamp(1.1rem,1.6vw,1.4rem);line-height:1.45;max-width:38ch}
+
+/* Comparison */
+.row{display:grid;grid-template-columns:1fr 1.5fr;gap:8px 40px;align-items:baseline;padding:26px 0;border-top:1px solid #d5d5d2}
+.old{color:var(--muted)}
+.old span{background:linear-gradient(var(--blue),var(--blue)) 0 55%/100% 2px no-repeat;transition:background-size .8s .15s var(--ease)}
+.js .row:not(.in) .old span{background-size:0 2px}
+.new{font:500 clamp(1.35rem,2.5vw,2.1rem)/1.2 var(--display);letter-spacing:-.02em}
+
+/* Services */
+.services{background:var(--mist)}
+.service{display:grid;grid-template-columns:1.3fr 1fr auto;gap:10px 40px;align-items:center;margin:0 calc(var(--pad)*-1);padding:30px var(--pad);text-decoration:none;background:linear-gradient(var(--taxi),var(--taxi)) 0 0/0 100% no-repeat;transition:background-size .5s var(--ease)}
+.service:hover,.service:focus-visible{background-size:100% 100%}
+.service h3{font-size:clamp(1.6rem,3.4vw,2.9rem);font-weight:800}
+.service svg{width:34px;transition:transform .4s var(--ease)}
+.service:hover svg{transform:translateX(10px)}
+
+/* Process */
+.process{background:var(--ink);color:var(--white)}
+.steps{list-style:none;padding:0}
+.steps li{display:grid;grid-template-columns:1.2fr 1fr;gap:10px 40px;align-items:baseline;padding:clamp(22px,3.5vw,44px) 0}
+.steps h3{font-size:clamp(2.8rem,9vw,8rem);font-weight:800;letter-spacing:-.045em;transition:color .5s,filter .5s}
+.steps p{max-width:36ch;color:#d9d7d0}
+.js .steps li:not(.on) h3{color:#77736a;filter:blur(3px)}
+.steps li.on h3{color:var(--taxi)}
+
+/* Principles */
+.principles{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:48px}
+.principles h3{font-size:1.75rem;font-weight:800;margin-bottom:12px}
+.principles p{color:var(--muted);max-width:34ch}
+
+/* Closing */
+.close{background:var(--taxi)}
+.close h2{font-size:clamp(2.8rem,9vw,8rem);max-width:11ch;margin-bottom:28px;letter-spacing:-.045em}
+.close p{font-size:1.2rem;max-width:42ch;margin-bottom:34px}
+footer{background:var(--ink);color:var(--white);padding:48px var(--pad);display:flex;flex-wrap:wrap;justify-content:space-between;gap:28px}
+footer a{display:block;padding:4px 0;overflow-wrap:anywhere}
+
+@media(max-width:720px){
+  header .btn{display:none}
+  .row,.steps li,.service{grid-template-columns:1fr}
+  .service svg{display:none}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{transition:none!important}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <a class="logo" href="index.html">Good Shot Media</a>
+  <nav aria-label="Main">
+    <a href="services.html">Services</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <a class="btn" href="https://wa.me/919702390894">Chat on WhatsApp</a>
+</header>
+
+<main>
+<section class="hero">
+  <h1 id="headline">
+    <span class="w">Marketing</span> <span class="w">aimed</span> <span class="w">at</span> <span class="w" id="target">leads,</span> <span class="w">not</span> <span class="w likes">likes.</span>
+    <span class="focus" id="focus" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+  </h1>
+  <div class="hero-foot">
+    <p>We help founders, B2B and tech companies, and growing businesses turn marketing into a source of real customers.</p>
+    <div class="actions">
+      <a class="btn" href="https://wa.me/919702390894">Chat on WhatsApp</a>
+      <a class="btn line" href="services.html">See what we do</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Not another agency. A growth partner.</h2>
+  <div class="row reveal"><p class="old"><span>Starts with a content calendar</span></p><p class="new">We start with your business goal</p></div>
+  <div class="row reveal"><p class="old"><span>Reports likes and reach</span></p><p class="new">We report leads and what each one cost</p></div>
+  <div class="row reveal"><p class="old"><span>Runs the same playbook for everyone</span></p><p class="new">We build your positioning from scratch</p></div>
+  <div class="row reveal"><p class="old"><span>Splits work into separate teams</span></p><p class="new">We run it as one connected system</p></div>
+  <div class="row reveal"><p class="old"><span>Hands you to a junior team</span></p><p class="new">Our founders stay involved</p></div>
+</section>
+
+<section class="services">
+  <h2>What we do</h2>
+  <a class="service" href="services.html#gtm"><h3>Go-to-market and growth</h3><p>Decide who to sell to, what to say and where to say it.</p><svg viewBox="0 0 34 20" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M0 10h31M22 1l9 9-9 9"/></svg></a>
+  <a class="service" href="services.html#positioning"><h3>B2B and tech positioning</h3><p>Make a complex product easy to understand and easy to buy.</p><svg viewBox="0 0 34 20" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M0 10h31M22 1l9 9-9 9"/></svg></a>
+  <a class="service" href="services.html"><h3>Content and founder branding</h3><p>Turn what you know into a reason for buyers to trust you.</p><svg viewBox="0 0 34 20" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M0 10h31M22 1l9 9-9 9"/></svg></a>
+  <a class="service" href="services.html"><h3>Performance marketing</h3><p>Run paid campaigns judged on lead quality and cost.</p><svg viewBox="0 0 34 20" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M0 10h31M22 1l9 9-9 9"/></svg></a>
+  <a class="service" href="services.html"><h3>Influencer partnerships</h3><p>Work with creators your customers already listen to.</p><svg viewBox="0 0 34 20" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M0 10h31M22 1l9 9-9 9"/></svg></a>
+</section>
+
+<section class="process">
+  <h2>How we work</h2>
+  <ol class="steps">
+    <li><h3>Diagnose</h3><p>We look at your business, your buyers and what your marketing is doing today.</p></li>
+    <li><h3>Position</h3><p>We agree on who you are for and why they should choose you.</p></li>
+    <li><h3>Launch</h3><p>We put the plan live across the channels that suit your buyers.</p></li>
+    <li><h3>Compound</h3><p>We keep what works, cut what doesn't and build on the results.</p></li>
+  </ol>
+</section>
+
+<section>
+  <h2>What we believe</h2>
+  <div class="principles">
+    <div><h3>Clarity before content</h3><p>If the message is unclear, posting more of it won't help.</p></div>
+    <div><h3>Systems over stunts</h3><p>One viral post fades. A working system keeps bringing people in.</p></div>
+    <div><h3>Revenue is the scoreboard</h3><p>We judge our work by what it does for your business.</p></div>
+  </div>
+</section>
+
+<section class="close">
+  <h2>Ready to take the shot?</h2>
+  <p>Tell us what you're trying to grow. The first call is free, with no obligation.</p>
+  <div class="actions">
+    <a class="btn" href="https://wa.me/919702390894">Chat on WhatsApp</a>
+    <a class="btn line" href="contact.html">Send a brief</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div><p class="logo">Good Shot Media</p><p>Mumbai, working with brands across India</p></div>
+  <div><a href="tel:+919702390894">+91 97023 90894</a><a href="mailto:goodshotmedia.in@gmail.com">goodshotmedia.in@gmail.com</a></div>
+  <p>© 2026 Good Shot Media</p>
+</footer>
+
+<script>
+(() => {
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const words = [...document.querySelectorAll('.w')];
+  const frame = document.getElementById('focus');
+  const target = document.getElementById('target');
+  const wait = ms => new Promise(r => setTimeout(r, ms));
+  let current = target;
+
+  function aim(word) {
+    current = word;
+    const p = Math.max(6, word.offsetHeight * .06);
+    frame.style.width = word.offsetWidth + p * 2 + 'px';
+    frame.style.height = word.offsetHeight + p * 2 + 'px';
+    frame.style.transform = `translate(${word.offsetLeft - p}px,${word.offsetTop - p}px)`;
+    frame.style.opacity = 1;
+  }
+
+  async function play() {
+    if (document.fonts) await Promise.race([document.fonts.ready, wait(1500)]);
+    if (!still) {
+      for (const word of words) {
+        aim(word);
+        await wait(260);
+        if (!word.classList.contains('likes')) word.classList.add('sharp');
+        await wait(120);
+      }
+    }
+    words.forEach(w => w.classList.add(w.classList.contains('likes') ? 'done' : 'sharp'));
+    aim(target);
+    words.forEach(w => w.addEventListener('pointerenter', () => aim(w)));
+    document.getElementById('headline').addEventListener('pointerleave', () => aim(target));
+  }
+  play();
+  addEventListener('resize', () => aim(current));
+
+  const reveal = new IntersectionObserver(entries => entries.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('in'); reveal.unobserve(e.target); }
+  }), { threshold: .6 });
+  document.querySelectorAll('.reveal').forEach(el => reveal.observe(el));
+
+  const steps = new IntersectionObserver(entries => entries.forEach(e => {
+    if (e.isIntersecting) e.target.classList.add('on');
+  }), { rootMargin: '0px 0px -35% 0px' });
+  document.querySelectorAll('.steps li').forEach(el => steps.observe(el));
+})();
+</script>
+</body>
+</html>
