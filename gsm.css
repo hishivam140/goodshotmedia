@@ -240,3 +240,24 @@ h1 em { color: var(--orange); font-size: 1.12em; letter-spacing: -.035em; }
 .solo { max-width: 22ch; margin-bottom: clamp(36px, 4.5vw, 68px); }
 .old { font-size: clamp(1.0625rem, 1.5vw, 1.35rem); }
 @media (max-width: 640px) { .burst { left: 3.35em; width: .5em; } }
+
+/* ===== PROFESSIONAL POLISH ===== */
+h1 { font-weight: 700; letter-spacing: -.04em; }
+h1 em, .belief em { letter-spacing: -.02em; }
+h2, h3 { letter-spacing: -.028em; }
+.cta h2 { font-size: clamp(3rem, 10vw, 10.5rem); font-weight: 700; letter-spacing: -.035em; }
+.rows a { font-weight: 600; letter-spacing: -.03em; }
+.burst { left: 4.3em; }
+.stairs li:nth-child(3) { background: var(--navy-line); color: var(--white); }
+
+/* Calculator */
+.calc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 56px clamp(40px, 8vw, 140px); align-items: end; }
+.calc-in { display: grid; gap: 34px; }
+.calc-in label { display: flex; justify-content: space-between; align-items: baseline; gap: 20px; }
+.calc-in output { font-size: 1.6rem; font-weight: 600; font-variant-numeric: tabular-nums; }
+.calc-in input { width: 100%; height: 32px; margin: 6px 0 0; accent-color: var(--orange); cursor: pointer; }
+.calc-out strong { display: block; font: italic 400 clamp(4rem, 10.5vw, 10.5rem)/.95 var(--serif); letter-spacing: -.02em; color: var(--orange); margin: 6px 0 22px; }
+.calc-out p { font-size: 1.125rem; }
+.calc-out .btn { margin-top: 30px; }
+.calc-note { margin-top: 34px; color: var(--navy-pale); }
+@media
