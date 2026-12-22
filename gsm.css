@@ -199,3 +199,37 @@ h1 em { color: var(--orange); font-size: 1.12em; letter-spacing: -.035em; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* ===== MOTION AND SIMPLER HOMEPAGE ===== */
+@view-transition { navigation: auto; }
+.solo { margin-bottom: clamp(48px, 7vw, 104px); max-width: 13ch; }
+.shot-next { padding: var(--space) var(--pad); }
+.shot-next .belief span { width: fit-content; }
+
+/* The shot: orange expands from the logo rays as you scroll */
+.motion .shot { height: 250svh; }
+.motion .shot-stage { position: sticky; top: 84px; height: calc(100svh - 84px); overflow: hidden; }
+.motion .shot .hero { height: 100%; min-height: 0; }
+.motion .shot-next { position: absolute; inset: 0; display: flex; align-items: center; padding-block: 24px; clip-path: circle(calc(var(--p, 0) * 150%) at var(--x, 70%) var(--y, 45%)); }
+.motion .shot-next .belief span { background: linear-gradient(var(--navy), var(--navy)) 0 56% / calc(var(--q, 0) * 100%) 3px no-repeat; }
+.motion .shot-next .belief em { transform: translateY(calc((1 - var(--q, 0)) * 45%)); }
+
+/* Headlines rise word by word */
+.motion .w { display: inline-block; overflow: hidden; vertical-align: top; padding: .06em .08em .18em 0; margin: -.06em -.08em -.18em 0; }
+.motion .w > span { display: inline-block; transform: translateY(120%); transition: transform .9s var(--ease); transition-delay: calc(var(--i) * 60ms); }
+.motion .in .w > span { transform: none; }
+
+/* Services glide in from both sides and fill with orange */
+.slides { overflow: hidden; }
+.rows a { display: block; width: fit-content; max-width: 100%; padding: .1em .16em .16em; margin-left: -.16em; font-size: clamp(2.1rem, 5vw, 5.4rem); font-weight: 700; line-height: 1.05; letter-spacing: -.04em; text-decoration: none; transform: translateX(var(--shift, 0)); background: linear-gradient(var(--orange), var(--orange)) 0 0 / 0 100% no-repeat; transition: background-size .5s var(--ease); }
+.rows a + a { margin-top: .14em; }
+.rows a:hover, .rows a:focus-visible { background-size: 100% 100%; }
+
+/* Lists on the Services page arrive one by one */
+.motion .chap .do li { opacity: 0; transform: translateY(24px); transition: opacity .6s, transform .7s var(--ease); }
+.motion .chap.in .do li { opacity: 1; transform: none; }
+.motion .chap .do li:nth-child(2) { transition-delay: .1s; }
+.motion .chap .do li:nth-child(3) { transition-delay: .2s; }
+.motion .chap .do li:nth-child(4) { transition-delay: .3s; }
+
+@media (prefers-reduced-motion: reduce) { @view-transition { navigation: none; } }
